@@ -405,3 +405,14 @@ header{gap:14px}
 .faq{margin:12px 0;padding:18px 22px}
 .faq summary{cursor:pointer;min-height:32px}
 .advsec h2{margin-top:30px}
+
+.distsearch{width:100%;padding:14px 16px;border:2px solid #F08630;border-radius:10px;font-size:16px;margin:12px 0;background:#fff}
+.distchips{margin:10px 0 16px}
+.distgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.distcard{border:1.5px solid #d9d9d9;border-top:4px solid #F08630;border-radius:10px;padding:20px;background:#fff}
+.distcard b{font-size:20px;display:block}
+.distdiv{color:#F08630;font-weight:700;font-size:13px}
+.distcard p{color:#444;font-size:14px;line-height:1.55;margin:10px 0}
+@media(max-width:1100px){.distgrid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:760px){.distgrid{grid-template-columns:1fr 1fr;gap:11px}.distcard{padding:16px}}
+@media(max-width:480px){.distgrid{grid-template-columns:1fr}}
