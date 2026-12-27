@@ -313,3 +313,24 @@ footer{margin-top:44px}
 .pageback{display:inline-flex;align-items:center;gap:8px;margin:0 0 20px;padding:10px 16px;border:1.5px solid #F08630;border-radius:8px;background:#fff;color:#F08630;font-weight:800;font-size:15px;cursor:pointer;min-height:46px}
 .pageback .ic svg{width:22px;height:22px}
 .back:not(.pageback){display:none}
+
+/* Balanced gaps, full width, no huge empty space */
+main{width:100%;max-width:none;margin:0;padding:24px 28px 8px}
+section{margin-top:26px}
+.grid,.trustgrid,.bdgrid,.divgrid,.companygrid,.quickgrid,.progrid,.kpi{gap:16px;align-items:stretch}
+.card,.trust,.bdcard,.divcard,.panel,.procard{height:100%}
+.mode{min-height:118px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.rolegrid .mode{min-height:104px}
+.hero{margin:0 0 20px}
+.chips{margin:14px 0}
+.search{margin:14px 0}
+footer{margin-top:36px;padding:34px 28px 24px}
+.fgrid{gap:26px}
+@media(min-width:1600px){main{padding:28px 40px 8px}footer{padding:36px 40px 26px}.grid{grid-template-columns:repeat(6,1fr)}}
+@media(max-width:900px){main{padding:20px 18px 6px}footer{padding:30px 18px 22px}}
+@media(max-width:560px){main{padding:16px 14px 4px}.grid,.trustgrid,.bdgrid,.divgrid{gap:11px}.mode{min-height:104px;padding:16px 8px}section{margin-top:20px}footer{padding:28px 14px 20px}.fgrid{gap:20px}}
+.rowbtns{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}
+.rowbtns .btn{margin:0;width:100%}
+main .btn{margin-top:8px;margin-bottom:8px}
+.rowbtns .btn,.quickgrid .btn,.panel .btn{margin-top:0;margin-bottom:0}
+@media(max-width:560px){.rowbtns{grid-template-columns:1fr;gap:12px}}
