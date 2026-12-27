@@ -189,6 +189,26 @@ h2.sec .ic svg{width:26px;height:26px}
 .tag .ic svg{width:13px;height:13px}
 .tag .ic{vertical-align:-2px;margin-right:4px}
 @media(min-width:1600px){.grid{grid-template-columns:repeat(6,1fr)}.rolegrid{grid-template-columns:repeat(8,1fr)}.companygrid{grid-template-columns:repeat(10,1fr)}.modes{grid-template-columns:repeat(3,1fr)}}
+/* Rannaghor Pro heavy */
+.progrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;width:100%}
+.procard{background:#fff;border:1.5px solid #d9d9d9;border-radius:8px;padding:16px;min-width:0;overflow-wrap:anywhere}
+.procard h3{margin:0 0 10px;color:#F08630}
+.procard label{display:block;font-weight:700;margin:10px 0 5px}
+.procard input,.procard select,.procard textarea{width:100%;padding:11px;border:1.5px solid #bdbdbd;border-radius:8px;background:#fff}
+.protabs{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px;scrollbar-width:none}
+.protabs button{flex:none;min-height:44px}
+.tablewrap{overflow-x:auto;width:100%;border:1.5px solid #d9d9d9;border-radius:8px;background:#fff}
+.tablewrap table{border-collapse:collapse;min-width:720px;width:100%}
+.tablewrap th,.tablewrap td{border:1px solid #d9d9d9;padding:8px;text-align:center;white-space:nowrap}
+.mealcell{min-width:44px;min-height:40px;border:1.5px solid #d9d9d9;background:#fff;border-radius:6px;font-weight:800;cursor:pointer}
+.mealcell.on{background:#F08630;color:#fff;border-color:#F08630}
+.mealcell.half{background:#fff;color:#F08630;border-color:#F08630}
+.prolist{margin:10px 0;padding-left:20px;line-height:1.7}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0}
+.kpi div{border:1.5px solid #d9d9d9;border-radius:8px;padding:14px;background:#fff}
+.kpi b{font-size:24px;color:#F08630;display:block}
+@media(max-width:640px){.progrid{grid-template-columns:1fr}.procard{padding:14px}.tablewrap table{min-width:680px}}
+@media print{header,nav,footer,.toast,.btn,.addbtn,.protabs{display:none!important}body{padding:0}main{padding:0}}
 </style></head><body>
 <header>
 <div class="logo"><svg width="265" height="262" viewBox="0 0 265 262" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -513,6 +533,200 @@ function companySectionHTML(){const c=co();const CI={about:"info",contact:"mail"
 function companyHTML(){const c=co();const k=view.company&&c.pages[view.company]?view.company:"about";const pg=c.pages[k];
  return `<button class="back" onclick="go('more')">${icon("back")}${c.back}</button><h1 style="font-size:24px;margin:0 0 6px">${pg.t}</h1><p class="note">${pg.d}</p><div class="panel legal">${pg.b}</div>${companySectionHTML()}`}
 function footerHTML(){const c=co();const bn=S.lang==="bn";const col=(h,items)=>`<div class="fcol"><h4>${h}</h4>${items}</div>`;const svc=[["home",t().recipes],["directory",bn?"হোটেল, দোকান, ক্যাটারিং, মেস":"Hotels, shops, catering, mess"],["mess",pt().messMgr],["catering",t().catering],["bazar",t().bazar],["plan",t().plan]].map(x=>`<button onclick="go('${x[0]}')">${x[1]}</button>`).join("");const comp=["about","partner","careers","press"].map(k=>`<button onclick="openCompany('${k}')">${c.pages[k].t}</button>`).join("");const sup=["contact","help","trust"].map(k=>`<button onclick="openCompany('${k}')">${c.pages[k].t}</button>`).join("");const leg=["privacy","terms","refund"].map(k=>`<button onclick="openCompany('${k}')">${c.pages[k].t}</button>`).join("");return `<footer><div class="fgrid"><div class="fcol"><b style="font-size:24px;color:#F08630">Rannaghor</b><p class="fcopy">${bn?"ছাত্র, ব্যাচেলর, রোগী, পরিবার, হোটেল, ছোট দোকান, ক্যাটারিং ও মেস, সবাই এক সিস্টেমে।":"Students, bachelors, patients, families, hotels, small shops, catering and mess, everyone in one system."}<br>hello@zexibo.com<br>legal@zexibo.com</p></div>${col(bn?"সেবা":"Services",svc)}${col(c.title,comp)}${col(bn?"সাপোর্ট":"Support",sup)}${col(bn?"আইনি":"Legal",leg)}</div><p class="fcopy fbottom">© 2026 Rannaghor · ZEXIBO. ${bn?"সর্বস্বত্ব সংরক্ষিত।":"All rights reserved."} ${t().version}</p></footer>`}
+
+// ===== Rannaghor Pro Heavy Upgrade (local only) =====
+S.pro=S.pro||{};const P=S.pro;
+P.messGrid=P.messGrid||{};P.messItems=P.messItems||[];P.notice=P.notice||"";P.ownRecipes=P.ownRecipes||[];P.pantryExp=P.pantryExp||[];
+P.bizProfile=P.bizProfile||{};P.soldOut=P.soldOut||[];P.bookings=P.bookings||[];P.fulfil=P.fulfil||"takeaway";
+P.payments=P.payments||[];P.stock=P.stock||[];P.khata=P.khata||[];P.tables=P.tables||[];P.kitchen=P.kitchen||[];
+P.catering=P.catering||{guests:50,perPlate:350,advance:0,equip:{}};P.health=P.health||{logs:[]};P.sales=P.sales||[];
+function bn(){return S.lang==="bn"} function tx(a,b){return bn()?a:b}
+function val(id){const e=document.getElementById(id);return e?e.value.trim():""}
+function num(id){return parseFloat(val(id))||0}
+function printHTML(title,body){const w=window.open("","_blank");if(!w){toast(tx("প্রিন্ট উইন্ডো খোলা যায়নি","Print window blocked"));return}w.document.write(`<html><head><title>${esc(title)}</title><style>body{font-family:'Noto Sans Bengali',sans-serif;padding:28px;color:#1a1a1a}h1{color:#F08630}table{border-collapse:collapse;width:100%}td,th{border:1px solid #999;padding:8px}</style></head><body><h1>Rannaghor</h1><h2>${esc(title)}</h2>${body}<p>hello@zexibo.com</p></body></html>`);w.document.close();w.focus();w.print()}
+function messProHTML(){
+ const members=S.mess.members||[];const days=Array.from({length:31},(_,i)=>i+1);
+ const totalGrid=members.reduce((a,m)=>a+days.reduce((x,d)=>x+(+(P.messGrid[m.name]||{})[d]||0),0),0);
+ const itemTotal=P.messItems.reduce((a,i)=>a+(+i.cost||0),0);
+ return `<h2 class="sec">${icon("mess")}Mess Pro</h2>
+ <div class="kpi"><div><b>${totalGrid}</b>${tx("গ্রিড মিল","Grid meals")}</div><div><b>৳${itemTotal}</b>${tx("আইটেম বাজার","Item bazar")}</div><div><b>${members.length}</b>${tx("সদস্য","Members")}</div></div>
+ <div class="procard"><h3>${tx("৩১ দিনের মিল গ্রিড, চাপ দিলে পূর্ণ, অর্ধেক, বন্ধ","31-day meal grid, tap for full, half, off")}</h3>
+ ${members.length?`<div class="tablewrap"><table><tr><th>${tx("সদস্য","Member")}</th>${days.map(d=>`<th>${d}</th>`).join("")}<th>${tx("মোট","Total")}</th></tr>
+ ${members.map(m=>{const g=P.messGrid[m.name]||{};const tot=days.reduce((a,d)=>a+(+g[d]||0),0);return `<tr><td><b>${esc(m.name)}</b></td>${days.map(d=>{const v=+g[d]||0;return `<td><button class="mealcell ${v===1?"on":v===0.5?"half":""}" onclick="cycleMeal('${esc(m.name).replace(/'/g,"\\'")}',${d})">${v===1?"1":v===0.5?"½":"0"}</button></td>`}).join("")}<td><b>${tot}</b></td></tr>`}).join("")}</table></div>`:`<p class="note">${tx("আগে মেস পেজে সদস্য যোগ করো।","Add members on Mess page first.")}</p>`}
+ <h3>${tx("বাজার রোটেশন","Bazar rotation")}</h3><p>${members.length?days.slice(0,7).map(d=>`${tx("দিন","Day")} ${d}: <b>${esc(members[(d-1)%members.length].name)}</b>`).join(" · "):tx("সদস্য নেই","No members")}</p></div>
+ <div class="progrid" style="margin-top:14px"><div class="procard"><h3>${tx("আইটেম বাজার","Item bazar")}</h3>
+ <label>${tx("আইটেম","Item")}</label><input id="miName" autocomplete="off"><label>${tx("খরচ টাকা","Cost BDT")}</label><input id="miCost" type="number"><label>${tx("কে কিনলো","Bought by")}</label><input id="miBy" autocomplete="off">
+ <button class="btn" onclick="addMessItem()">${t().add}</button><ul class="prolist">${P.messItems.map((i,x)=>`<li>${esc(i.name)} · ৳${i.cost} · ${esc(i.by)} <button class="del" onclick="P.messItems.splice(${x},1);save();render()">${icon("close")}</button></li>`).join("")}</ul></div>
+ <div class="procard"><h3>${tx("নোটিশ ও রিপোর্ট","Notice and report")}</h3><label>${tx("মেস নোটিশ","Mess notice")}</label><textarea id="messNotice" rows="4">${esc(P.notice)}</textarea>
+ <button class="btn" onclick="P.notice=val('messNotice');save();toast(pt().saved);render()">${tx("সেভ","Save")}</button>
+ <button class="btn alt" onclick="printMessReport()">${tx("মাসিক রিপোর্ট প্রিন্ট","Print monthly report")}</button>
+ ${P.notice?`<p class="note">${esc(P.notice)}</p>`:""}</div></div>`}
+function cycleMeal(name,d){P.messGrid[name]=P.messGrid[name]||{};const v=+P.messGrid[name][d]||0;P.messGrid[name][d]=v===0?1:v===1?0.5:0;save();render()}
+function addMessItem(){if(!val("miName"))return toast(pt().fill);P.messItems.push({name:val("miName"),cost:num("miCost"),by:val("miBy")});save();render()}
+function printMessReport(){printHTML(tx("মেস মাসিক রিপোর্ট","Mess monthly report"),`<p>${esc(P.notice)}</p><table><tr><th>${tx("আইটেম","Item")}</th><th>৳</th><th>${tx("কে","By")}</th></tr>${P.messItems.map(i=>`<tr><td>${esc(i.name)}</td><td>${i.cost}</td><td>${esc(i.by)}</td></tr>`).join("")}</table>`)}
+function recipeProHTML(){
+ const soon=P.pantryExp.filter(x=>x.date&&new Date(x.date)<new Date(Date.now()+3*864e5));
+ return `<h2 class="sec">${icon("recipe")}Recipe Pro</h2><div class="progrid">
+ <div class="procard"><h3>${tx("নিজের রেসিপি যোগ করো","Add own recipe")}</h3><label>${tx("নাম","Name")}</label><input id="orName" autocomplete="off">
+ <label>${tx("উপকরণ, কমা দিয়ে","Ingredients, comma separated")}</label><textarea id="orIng" rows="3"></textarea>
+ <label>${tx("ধাপ","Steps")}</label><textarea id="orSteps" rows="3"></textarea>
+ <button class="btn" onclick="addOwnRecipe()">${t().add}</button>
+ <ul class="prolist">${P.ownRecipes.map((r,i)=>`<li><b>${esc(r.name)}</b><br>${esc(r.ing)}<br>${esc(r.steps)} <button class="del" onclick="P.ownRecipes.splice(${i},1);save();render()">${icon("close")}</button></li>`).join("")}</ul></div>
+ <div class="procard"><h3>${tx("প্যান্ট্রি মেয়াদ","Pantry expiry")}</h3><label>${tx("জিনিস","Item")}</label><input id="peName" autocomplete="off">
+ <label>${tx("মেয়াদ শেষের তারিখ","Expiry date")}</label><input id="peDate" type="date">
+ <button class="btn" onclick="addPantryExp()">${t().add}</button>
+ ${soon.length?`<p class="note">${icon("alert")}${tx("মেয়াদ কাছে বা শেষ","Expiring soon or expired")}: ${soon.map(x=>esc(x.name)).join(", ")}</p>`:""}
+ <ul class="prolist">${P.pantryExp.map((x,i)=>`<li>${esc(x.name)} · ${esc(x.date)} <button class="del" onclick="P.pantryExp.splice(${i},1);save();render()">${icon("close")}</button></li>`).join("")}</ul></div>
+ <div class="procard"><h3>${tx("না থাকা উপকরণ বাজারে","Missing ingredients to bazar")}</h3>
+ <label>${tx("রেসিপি বাছো","Choose recipe")}</label><select id="missRecipe">${R.map(r=>`<option value="${r.id}">${L(r.n)}</option>`).join("")}</select>
+ <button class="btn" onclick="addMissing()">${tx("না থাকাগুলো বাজারে দাও","Add missing to bazar")}</button>
+ <h3>${tx("বদলি উপকরণ","Substitutions")}</h3><ul class="prolist">
+ <li>${tx("ঘি না থাকলে সরিষার তেল বা মাখন","No ghee: mustard oil or butter")}</li>
+ <li>${tx("টক দই না থাকলে লেবুর রস","No curd: lemon juice")}</li>
+ <li>${tx("নারকেল দুধ না থাকলে দুধ ও চিনি অল্প","No coconut milk: milk with a little sugar")}</li>
+ <li>${tx("মুরগি না থাকলে ডিম বা সয়াবিন","No chicken: egg or soybean")}</li></ul></div></div>`}
+function addOwnRecipe(){if(!val("orName"))return toast(pt().fill);P.ownRecipes.unshift({name:val("orName"),ing:val("orIng"),steps:val("orSteps")});save();render()}
+function addPantryExp(){if(!val("peName"))return toast(pt().fill);P.pantryExp.push({name:val("peName"),date:val("peDate")});save();render()}
+function addMissing(){const r=R.find(x=>x.id==val("missRecipe"));const have=(S.pantry||[]).join(" ").toLowerCase();let n=0;r.ing.forEach(i=>{if(!have.includes(i[1].toLowerCase())){S.bazar.push({name:bn()?i[0]:i[1],qty:i[2]+" "+i[3],done:false,from:L(r.n)});n++}});save();toast(n+" "+tx("টি বাজারে যোগ হয়েছে","added to bazar"))}
+function directoryProHTML(){
+ const link=location.href.split("#")[0]+"#/directory";const menuText=(S.businesses[0]?L(S.businesses[0].name):"Rannaghor")+" menu: "+link;
+ return `<h2 class="sec">${icon("directory")}Directory Pro</h2><div class="progrid">
+ <div class="procard"><h3>${tx("ব্যবসার প্রোফাইল","Business profile")}</h3>
+ <label>${tx("নাম","Name")}</label><input id="bpName" value="${esc(P.bizProfile.name||"")}" autocomplete="off">
+ <label>${tx("খোলার সময়","Opening hours")}</label><input id="bpHours" value="${esc(P.bizProfile.hours||"")}" placeholder="10 AM - 10 PM" autocomplete="off">
+ <label>${tx("ডেলিভারি এলাকা","Delivery area")}</label><input id="bpArea" value="${esc(P.bizProfile.area||"")}" autocomplete="off">
+ <label>${tx("সর্বনিম্ন অর্ডার টাকা","Minimum order BDT")}</label><input id="bpMin" type="number" value="${esc(P.bizProfile.min||"")}">
+ <button class="btn" onclick="saveBizProfile()">${tx("সেভ","Save")}</button>
+ <h3>${tx("QR মেনু লিংক","QR menu link")}</h3><p class="note">${esc(menuText)}</p>
+ <button class="btn alt" onclick="navigator.clipboard&&navigator.clipboard.writeText('${link}');toast(pt().saved)">${tx("মেনু লিংক কপি","Copy menu link")}</button>
+ <p class="note">${tx("এই লিংক দিয়ে নিজের QR বানিয়ে টেবিলে রাখা যাবে।","Make your own QR from this link for tables.")}</p></div>
+ <div class="procard"><h3>${tx("Sold out ও টেবিল বুকিং","Sold out and table booking")}</h3>
+ <label>${tx("আইটেম","Item")}</label><input id="soName" autocomplete="off"><button class="btn alt" onclick="toggleSoldOut()">${tx("Sold out বদলাও","Toggle sold out")}</button>
+ <ul class="prolist">${P.soldOut.map(x=>`<li>${esc(x)} · Sold out</li>`).join("")}</ul>
+ <label>${tx("নাম","Name")}</label><input id="bkName" autocomplete="off"><label>${tx("তারিখ ও সময়","Date and time")}</label><input id="bkWhen" type="datetime-local">
+ <label>${tx("কত জন","Guests")}</label><input id="bkGuests" type="number">
+ <label>${tx("নেওয়ার ধরন","Fulfilment")}</label><select id="bkType"><option value="takeaway">${tx("টেকঅ্যাওয়ে","Takeaway")}</option><option value="delivery">${tx("ডেলিভারি","Delivery")}</option><option value="dinein">${tx("বসে খাওয়া","Dine in")}</option></select>
+ <button class="btn" onclick="addBooking()">${tx("বুকিং অনুরোধ সেভ","Save booking request")}</button>
+ <ul class="prolist">${P.bookings.map((b,i)=>`<li>${esc(b.name)} · ${esc(b.when)} · ${b.guests} · ${esc(b.type)} <button class="del" onclick="P.bookings.splice(${i},1);save();render()">${icon("close")}</button></li>`).join("")}</ul></div></div>`}
+function saveBizProfile(){P.bizProfile={name:val("bpName"),hours:val("bpHours"),area:val("bpArea"),min:val("bpMin")};save();toast(pt().saved);render()}
+function toggleSoldOut(){const n=val("soName");if(!n)return;P.soldOut=P.soldOut.includes(n)?P.soldOut.filter(x=>x!==n):[...P.soldOut,n];save();render()}
+function addBooking(){if(!val("bkName"))return toast(pt().fill);P.bookings.unshift({name:val("bkName"),when:val("bkWhen"),guests:val("bkGuests"),type:val("bkType")});save();render()}
+function orderProHTML(){
+ return `<h2 class="sec">${icon("box")}Order Pro</h2><div class="progrid">
+ <div class="procard"><h3>${tx("সময় বাছো ও আবার অর্ডার","Schedule and reorder")}</h3>
+ <label>${tx("তারিখ","Date")}</label><input id="slotDate" type="date"><label>${tx("সময় স্লট","Time slot")}</label>
+ <select id="slotTime"><option>12:00-13:00</option><option>13:00-14:00</option><option>19:00-20:00</option><option>20:00-21:00</option></select>
+ <label>${tx("নেওয়ার ধরন","Fulfilment")}</label><select id="slotType"><option value="takeaway">${tx("টেকঅ্যাওয়ে","Takeaway")}</option><option value="delivery">${tx("ডেলিভারি","Delivery")}</option></select>
+ <button class="btn" onclick="saveSlot()">${tx("স্লট সেভ","Save slot")}</button>
+ ${P.slot?`<p class="note">${esc(P.slot.date)} · ${esc(P.slot.time)} · ${esc(P.slot.type)}</p>`:""}
+ <h3>${tx("আবার অর্ডার","Reorder")}</h3>${S.porders.length?S.porders.slice(0,5).map((o,i)=>`<p>#${i+1} ৳${o.total} <button class="addbtn" onclick="reorder(${i})">${tx("ঝুড়িতে দাও","Add to cart")}</button> <button class="addbtn" onclick="printInvoice(${i})">${tx("ইনভয়েস প্রিন্ট","Print invoice")}</button></p>`).join(""):`<p class="note">${pt().empty}</p>`}</div>
+ <div class="procard"><h3>${tx("পেমেন্ট রেকর্ড","Payment record")}</h3><p class="note">${tx("শুধু রেকর্ড, কোনো অনলাইন পেমেন্ট গেটওয়ে নয়।","Record only, no online payment gateway.")}</p>
+ <label>${tx("মাধ্যম","Method")}</label><select id="payMethod"><option>Cash</option><option>bKash</option><option>Nagad</option></select>
+ <label>${tx("টাকা","Amount BDT")}</label><input id="payAmt" type="number"><label>${tx("নোট","Note")}</label><input id="payNote" autocomplete="off">
+ <button class="btn" onclick="addPayment()">${t().add}</button>
+ <ul class="prolist">${P.payments.map((p,i)=>`<li>${esc(p.method)} · ৳${p.amount} · ${esc(p.note)} <button class="del" onclick="P.payments.splice(${i},1);save();render()">${icon("close")}</button></li>`).join("")}</ul></div></div>`}
+function saveSlot(){P.slot={date:val("slotDate"),time:val("slotTime"),type:val("slotType")};save();render()}
+function reorder(i){S.cart=JSON.parse(JSON.stringify(S.porders[i].items));save();toast(pt().saved);go("directory")}
+function printInvoice(i){const o=S.porders[i];printHTML("Invoice",`<p>${esc(o.name)} · ${esc(o.phone)}<br>${esc(o.addr)}</p><table>${o.items.map(c=>`<tr><td>${esc(c.name)}</td><td>${c.qty}</td><td>৳${c.price*c.qty}</td></tr>`).join("")}<tr><th>${pt().total}</th><th></th><th>৳${o.total}</th></tr></table>`)}
+function addPayment(){P.payments.unshift({method:val("payMethod"),amount:num("payAmt"),note:val("payNote")});save();render()}
+function shopProHTML(){
+ const low=P.stock.filter(x=>(+x.qty||0)<=(+x.low||0));
+ return `<h2 class="sec">${icon("shop")}Shop Pro</h2><div class="progrid">
+ <div class="procard"><h3>${tx("স্টক","Stock")}</h3><label>${tx("জিনিস","Item")}</label><input id="stName" autocomplete="off">
+ <label>${tx("পরিমাণ","Quantity")}</label><input id="stQty" type="number"><label>${tx("কম স্টক সীমা","Low stock limit")}</label><input id="stLow" type="number">
+ <label>${tx("মেয়াদ","Expiry")}</label><input id="stExp" type="date"><button class="btn" onclick="addStock()">${t().add}</button>
+ ${low.length?`<p class="note">${icon("alert")}${tx("কম স্টক","Low stock")}: ${low.map(x=>esc(x.name)).join(", ")}</p>`:""}
+ <ul class="prolist">${P.stock.map((x,i)=>`<li>${esc(x.name)} · ${x.qty} · ${esc(x.exp||"")} <button class="addbtn" onclick="P.stock[${i}].qty=Math.max(0,P.stock[${i}].qty-1);save();render()">-1</button> <button class="del" onclick="P.stock.splice(${i},1);save();render()">${icon("close")}</button></li>`).join("")}</ul></div>
+ <div class="procard"><h3>${tx("খাতা, বাকি হিসাব","Khata ledger")}</h3><label>${tx("ক্রেতা","Customer")}</label><input id="khName" autocomplete="off">
+ <label>${tx("বাকি টাকা","Due BDT")}</label><input id="khDue" type="number"><label>${tx("জমা টাকা","Paid BDT")}</label><input id="khPaid" type="number">
+ <button class="btn" onclick="addKhata()">${t().add}</button>
+ <ul class="prolist">${P.khata.map((x,i)=>`<li>${esc(x.name)} · ${tx("বাকি","Due")} ৳${x.due-x.paid} <button class="addbtn" onclick="printReceipt(${i})">${tx("রসিদ প্রিন্ট","Print receipt")}</button> <button class="del" onclick="P.khata.splice(${i},1);save();render()">${icon("close")}</button></li>`).join("")}</ul></div></div>`}
+function addStock(){if(!val("stName"))return toast(pt().fill);P.stock.push({name:val("stName"),qty:num("stQty"),low:num("stLow"),exp:val("stExp")});save();render()}
+function addKhata(){if(!val("khName"))return toast(pt().fill);P.khata.unshift({name:val("khName"),due:num("khDue"),paid:num("khPaid")});save();render()}
+function printReceipt(i){const x=P.khata[i];printHTML(tx("রসিদ","Receipt"),`<p>${esc(x.name)}<br>${tx("বাকি","Due")}: ৳${x.due}<br>${tx("জমা","Paid")}: ৳${x.paid}<br><b>${tx("বাকি আছে","Balance")}: ৳${x.due-x.paid}</b></p>`)}
+function hotelProHTML(){
+ const sales=P.sales.reduce((a,x)=>a+(+x.amount||0),0);const cost=num("mcCost"),price=num("mcPrice");
+ return `<h2 class="sec">${icon("hotel")}Hotel Pro</h2><div class="kpi"><div><b>৳${sales}</b>${tx("আজকের বিক্রি রেকর্ড","Daily sales record")}</div><div><b>${P.kitchen.filter(x=>x.status!=="ready").length}</b>${tx("রান্নাঘরে বাকি","Kitchen pending")}</div><div><b>${P.tables.filter(x=>x.status==="free").length}</b>${tx("খালি টেবিল","Free tables")}</div></div>
+ <div class="progrid"><div class="procard"><h3>${tx("টেবিল অবস্থা","Table status")}</h3>
+ <label>${tx("টেবিল নম্বর","Table number")}</label><input id="tbName" autocomplete="off"><button class="btn" onclick="addTable()">${t().add}</button>
+ <ul class="prolist">${P.tables.map((x,i)=>`<li>${esc(x.name)} · ${esc(x.status)} <button class="addbtn" onclick="cycleTable(${i})">${tx("বদলাও","Change")}</button></li>`).join("")}</ul>
+ <h3>${tx("দৈনিক বিক্রি","Daily sales")}</h3><label>${tx("টাকা","Amount")}</label><input id="saleAmt" type="number"><button class="btn alt" onclick="P.sales.unshift({amount:num('saleAmt'),at:new Date().toLocaleDateString()});save();render()">${t().add}</button></div>
+ <div class="procard"><h3>${tx("রান্নাঘরের সারি","Kitchen queue")}</h3><label>${tx("খাবার","Dish")}</label><input id="kqName" autocomplete="off">
+ <button class="btn" onclick="addKitchen()">${t().add}</button>
+ <ul class="prolist">${P.kitchen.map((x,i)=>`<li>${esc(x.name)} · ${esc(x.status)} <button class="addbtn" onclick="cycleKitchen(${i})">${tx("পরের ধাপ","Next")}</button></li>`).join("")}</ul>
+ <h3>${tx("মেনু খরচ হিসাব","Menu cost calculator")}</h3><label>${tx("খরচ টাকা","Cost BDT")}</label><input id="mcCost" type="number" oninput="render()">
+ <label>${tx("বিক্রির দাম টাকা","Selling price BDT")}</label><input id="mcPrice" type="number" oninput="render()">
+ <p><b>${tx("লাভ","Margin")}: ৳${price-cost} ${price?`(${Math.round((price-cost)/price*100)}%)`:""}</b></p></div></div>`}
+function addTable(){if(!val("tbName"))return;P.tables.push({name:val("tbName"),status:"free"});save();render()}
+function cycleTable(i){const s=["free","occupied","reserved","cleaning"];P.tables[i].status=s[(s.indexOf(P.tables[i].status)+1)%s.length];save();render()}
+function addKitchen(){if(!val("kqName"))return;P.kitchen.unshift({name:val("kqName"),status:"new"});save();render()}
+function cycleKitchen(i){const s=["new","cooking","ready","served"];P.kitchen[i].status=s[Math.min(s.length-1,s.indexOf(P.kitchen[i].status)+1)];save();render()}
+function cateringProHTML(){
+ const c=P.catering,total=(+c.guests||0)*(+c.perPlate||0),bal=total-(+c.advance||0);
+ const equip=[["ডেকচি","Cooking pots"],["প্লেট","Plates"],["গ্লাস","Glasses"],["চামচ","Spoons"],["টেবিল","Tables"],["চেয়ার","Chairs"],["গ্যাস","Gas"],["পানি","Water"]];
+ return `<h2 class="sec">${icon("catering")}Catering Pro</h2><div class="progrid">
+ <div class="procard"><h3>${tx("জনপ্রতি হিসাব","Per plate quote")}</h3>
+ <label>${tx("অতিথি সংখ্যা","Guest count")}</label><input type="number" value="${c.guests}" onchange="P.catering.guests=parseFloat(this.value)||0;save();render()">
+ <label>${tx("জনপ্রতি টাকা","Per plate BDT")}</label><input type="number" value="${c.perPlate}" onchange="P.catering.perPlate=parseFloat(this.value)||0;save();render()">
+ <label>${tx("অগ্রিম টাকা","Advance BDT")}</label><input type="number" value="${c.advance}" onchange="P.catering.advance=parseFloat(this.value)||0;save();render()">
+ <p style="font-size:19px"><b>${tx("মোট","Total")}: ৳${total}<br>${tx("বাকি","Balance")}: ৳${bal}</b></p>
+ <button class="btn" onclick="printHTML('${tx("ক্যাটারিং হিসাব","Catering quote")}','<p>${tx("অতিথি","Guests")}: ${c.guests}<br>${tx("জনপ্রতি","Per plate")}: ৳${c.perPlate}<br><b>${tx("মোট","Total")}: ৳${total}</b><br>${tx("অগ্রিম","Advance")}: ৳${c.advance}<br>${tx("বাকি","Balance")}: ৳${bal}</p>')">${tx("হিসাব প্রিন্ট","Print quote")}</button></div>
+ <div class="procard"><h3>${tx("রান্নার প্রস্তুতি তালিকা","Production list")}</h3><ul class="prolist">
+ <li>${tx("চাল আনুমানিক","Rice approx")}: ${Math.round(c.guests*0.12)} kg</li>
+ <li>${tx("মুরগি আনুমানিক","Chicken approx")}: ${Math.round(c.guests*0.18)} kg</li>
+ <li>${tx("তেল আনুমানিক","Oil approx")}: ${Math.round(c.guests*0.04)} L</li>
+ <li>${tx("পেঁয়াজ আনুমানিক","Onion approx")}: ${Math.round(c.guests*0.06)} kg</li></ul>
+ <p class="note">${tx("আনুমানিক হিসাব, রান্নার ধরন অনুযায়ী বদলাবে।","Estimate only, varies by menu.")}</p>
+ <h3>${tx("সরঞ্জাম চেকলিস্ট","Equipment checklist")}</h3>
+ ${equip.map(e=>`<label style="font-weight:600"><input type="checkbox" style="width:auto" ${c.equip[e[1]]?"checked":""} onchange="P.catering.equip['${e[1]}']=this.checked;save()"> ${bn()?e[0]:e[1]}</label>`).join("")}</div></div>`}
+function patientProHTML(){
+ const h=P.health,bmi=h.height&&h.weight?(h.weight/Math.pow(h.height/100,2)).toFixed(1):"-";
+ return `<h2 class="sec">${icon("patient")}Patient Pro</h2><div class="progrid">
+ <div class="procard"><h3>BMI</h3><label>${tx("উচ্চতা সেমি","Height cm")}</label><input id="bmiH" type="number" value="${h.height||""}">
+ <label>${tx("ওজন কেজি","Weight kg")}</label><input id="bmiW" type="number" value="${h.weight||""}">
+ <button class="btn" onclick="P.health.height=num('bmiH');P.health.weight=num('bmiW');save();render()">${tx("হিসাব করো","Calculate")}</button>
+ <p style="font-size:22px"><b>BMI: ${bmi}</b></p>
+ <button class="btn alt" onclick="printDietChart()">${tx("ডায়েট চার্ট প্রিন্ট","Print diet chart")}</button>
+ <p class="note">${tx("সাধারণ তথ্য, ডাক্তারের পরামর্শের বিকল্প নয়।","General information, not a substitute for a doctor.")}</p></div>
+ <div class="procard"><h3>${tx("খাবার বদলি","Food swaps")}</h3><ul class="prolist">
+ <li>${tx("সাদা ভাত বেশি হলে অর্ধেক ভাত, বেশি সবজি","Less white rice, more vegetables")}</li>
+ <li>${tx("চিনির চায়ের বদলে চিনি ছাড়া চা","Unsweetened tea instead of sugary tea")}</li>
+ <li>${tx("ভাজা খাবারের বদলে সেদ্ধ বা গ্রিল","Boiled or grilled instead of fried")}</li>
+ <li>${tx("মিষ্টি পানীয়ের বদলে পানি","Water instead of sweet drinks")}</li></ul>
+ <h3>${tx("ওজন ও সুগার লগ","Weight and sugar log")}</h3>
+ <label>${tx("ওজন কেজি","Weight kg")}</label><input id="logW" type="number"><label>${tx("সুগার","Sugar")}</label><input id="logS" type="number">
+ <button class="btn" onclick="addHealthLog()">${t().add}</button>
+ <ul class="prolist">${h.logs.map((x,i)=>`<li>${esc(x.at)} · ${x.weight} kg · ${tx("সুগার","Sugar")} ${x.sugar} <button class="del" onclick="P.health.logs.splice(${i},1);save();render()">${icon("close")}</button></li>`).join("")}</ul></div></div>`}
+function addHealthLog(){P.health.logs.unshift({at:new Date().toLocaleDateString(),weight:val("logW"),sugar:val("logS")});save();render()}
+function printDietChart(){const d=DIETS[S.diet.cond]||DIETS.general;printHTML(tx("ডায়েট চার্ট","Diet chart"),`<p>${L(d.label)}</p><h3>${pt().avoid}</h3><ul>${d.avoid.map(a=>`<li>${L(a)}</li>`).join("")}</ul><p>${tx("সাধারণ তথ্য, ডাক্তারের পরামর্শের বিকল্প নয়।","General information, not a substitute for a doctor.")}</p>`)}
+function backupHTML(){
+ return `<h2 class="sec">${icon("file")}${tx("ডেটা ব্যাকআপ","Data backup")}</h2><div class="procard">
+ <p class="note">${tx("সব ডেটা এই ব্রাউজারেই থাকে। ব্যাকআপ ফাইল নিজের কাছে রাখো।","All data stays in this browser. Keep your backup file safe.")}</p>
+ <button class="btn" onclick="exportData()">${tx("ব্যাকআপ ডাউনলোড","Download backup")}</button>
+ <label>${tx("ব্যাকআপ ফিরিয়ে আনো","Import backup")}</label><input type="file" accept=".json,application/json" onchange="importData(this)">
+ <button class="btn alt" onclick="if(confirm('${tx("Pro ডেটা মুছবে?","Delete Pro data?")}')){S.pro={};location.reload()}">${tx("Pro ডেটা মুছো","Delete Pro data")}</button></div>`}
+function exportData(){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(S,null,2)],{type:"application/json"}));a.download="rannaghor-backup.json";a.click();URL.revokeObjectURL(a.href)}
+function importData(input){const f=input.files[0];if(!f)return;f.text().then(txt=>{try{const data=JSON.parse(txt);if(!data||typeof data!=="object")throw 0;S=data;save();toast(pt().saved);location.reload()}catch(e){toast(tx("ভুল ফাইল","Invalid file"))}})}
+function proHTML(){
+ const tabs=[["mess","mess","Mess Pro"],["recipe","recipe","Recipe Pro"],["directory","directory","Directory Pro"],["order","box","Order Pro"],["shop","shop","Shop Pro"],["hotel","hotel","Hotel Pro"],["catering","catering","Catering Pro"],["patient","patient","Patient Pro"],["backup","file",tx("ব্যাকআপ","Backup")]];
+ view.proTab=view.proTab||"mess";
+ const body={mess:messProHTML,recipe:recipeProHTML,directory:directoryProHTML,order:orderProHTML,shop:shopProHTML,hotel:hotelProHTML,catering:cateringProHTML,patient:patientProHTML,backup:backupHTML}[view.proTab]();
+ return `<h1 style="font-size:28px;margin:4px 0 6px;color:#F08630">${icon("platform")}Rannaghor Pro</h1>
+ <p class="note">${tx("সব হিসাব এই ডিভাইসেই সেভ হয়। নমুনা তালিকা নমুনাই, আসল ব্যবসা নয়।","Everything saves on this device. Sample listings stay sample, not real businesses.")}</p>
+ <div class="protabs">${tabs.map(x=>`<button class="chip ${view.proTab===x[0]?"on":""}" onclick="view.proTab='${x[0]}';render()">${icon(x[1])} ${x[2]}</button>`).join("")}</div>${body}`}
+const _renderProBase=render;
+render=function(){
+ if(view.page==="pro"){
+  document.documentElement.lang=S.lang;document.getElementById("langbtn").textContent=bn()?"English":"বাংলা";
+  document.getElementById("app").innerHTML=proHTML()+footerHTML();
+  const nav=[["home","home",t().home],["directory","directory",bn()?"ডিরেক্টরি":"Directory"],["mess","mess",bn()?"মেস":"Mess"],["catering","catering",t().catering],["bazar","bazar",t().bazar],["pro","platform","Pro"],["platform","platform",pt().platform],["more","company",bn()?"কোম্পানি":"Company"]];
+  document.getElementById("nav").innerHTML=nav.map(([p,ic,label])=>`<button class="${p==="pro"?"on":""}" onclick="go('${p}')">${icon(ic)}${label}</button>`).join("");
+  return;
+ }
+ _renderProBase();
+ const navEl=document.getElementById("nav");
+ if(navEl&&!navEl.innerHTML.includes("go('pro')"))navEl.innerHTML+=`<button onclick="go('pro')">${icon("platform")}Pro</button>`;
+};
 
 render();
 </script><script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}</script>
