@@ -1,0 +1,801 @@
+{
+ "contentVersion": 1,
+ "updatedAt": "2026-12-28",
+ "announcementBn": "নতুন রেসিপি ও তথ্য এখন অ্যাপ খুললেই নিজে নিজে আসবে, বারবার APK লাগবে না।",
+ "announcementEn": "New recipes and details now arrive when you open the app, no repeated APK needed.",
+ "recipes": [
+  {
+   "nameBn": "ডিম ভাজি",
+   "nameEn": "Egg Fry",
+   "category": "quick",
+   "minutes": 10,
+   "servings": 1,
+   "kcal": 210,
+   "descBn": "ব্যাচেলর জীবনের সেরা বন্ধু। ভাত, রুটি দুটোর সঙ্গেই জমে।",
+   "descEn": "A bachelor favourite, great with rice or roti.",
+   "ingredientsBn": "ডিম 2 টা, পেঁয়াজ কুচি 1 টা, কাঁচা মরিচ 2 টা, হলুদ গুঁড়া 0.25 চা চামচ, লবণ 0.5 চা চামচ, তেল 1 টেবিল চামচ",
+   "ingredientsEn": "Egg 2 pc, Onion chopped 1 pc, Green chilli 2 pc, Turmeric 0.25 tsp, Salt 0.5 tsp, Oil 1 tbsp",
+   "stepsBn": "1. ডিম, পেঁয়াজ, মরিচ, হলুদ আর লবণ একসাথে ভালো করে ফেটাও।\n2. কড়াইতে তেল গরম করে ডিমের মিশ্রণ ঢেলে দাও।\n3. মাঝারি আঁচে ২ মিনিট রেখে উল্টে দাও, আরও ১ মিনিট ভাজো।\n4. গরম গরম ভাতের সঙ্গে পরিবেশন করো।",
+   "stepsEn": "1. Beat eggs with onion, chilli, turmeric and salt.\n2. Heat oil in a pan and pour in the egg mix.\n3. Cook 2 minutes, flip, fry 1 more minute.\n4. Serve hot with rice."
+  },
+  {
+   "nameBn": "আলু ভর্তা",
+   "nameEn": "Aloo Bhorta",
+   "category": "quick",
+   "minutes": 20,
+   "servings": 2,
+   "kcal": 180,
+   "descBn": "সেদ্ধ আলু, সরিষার তেল আর শুকনো মরিচের ঘ্রাণ।",
+   "descEn": "Mashed potato with mustard oil and dried chilli.",
+   "ingredientsBn": "আলু 4 টা, পেঁয়াজ কুচি 1 টা, শুকনো মরিচ 3 টা, সরিষার তেল 1 টেবিল চামচ, ধনেপাতা 2 টেবিল চামচ, লবণ 0.5 চা চামচ",
+   "ingredientsEn": "Potato 4 pc, Onion chopped 1 pc, Dried chilli 3 pc, Mustard oil 1 tbsp, Coriander 2 tbsp, Salt 0.5 tsp",
+   "stepsBn": "1. আলু সেদ্ধ করে খোসা ছাড়িয়ে নাও।\n2. শুকনো মরিচ তেলে ভেজে গুঁড়া করো।\n3. আলু, পেঁয়াজ, মরিচ, তেল, লবণ একসাথে মেখে নাও।\n4. ধনেপাতা ছড়িয়ে পরিবেশন করো।",
+   "stepsEn": "1. Boil potatoes and peel.\n2. Fry dried chillies and crush.\n3. Mash everything together with oil and salt.\n4. Top with coriander and serve."
+  },
+  {
+   "nameBn": "মসুর ডাল",
+   "nameEn": "Masoor Dal",
+   "category": "curry",
+   "minutes": 25,
+   "servings": 3,
+   "kcal": 160,
+   "descBn": "পাতলা ডাল, ভাতের সঙ্গে প্রতিদিনের সঙ্গী।",
+   "descEn": "Light lentil soup for everyday rice.",
+   "ingredientsBn": "মসুর ডাল 1 কাপ, হলুদ গুঁড়া 0.5 চা চামচ, রসুন কুচি 4 কোয়া, শুকনো মরিচ 2 টা, তেল 1 টেবিল চামচ, লবণ 1 চা চামচ",
+   "ingredientsEn": "Red lentils 1 cup, Turmeric 0.5 tsp, Garlic chopped 4 clove, Dried chilli 2 pc, Oil 1 tbsp, Salt 1 tsp",
+   "stepsBn": "1. ডাল ধুয়ে ৩ কাপ পানি আর হলুদ দিয়ে সেদ্ধ বসাও।\n2. ডাল গলে গেলে লবণ দিয়ে ঘুঁটে নাও।\n3. তেলে রসুন আর শুকনো মরিচ ভেজে ফোড়ন দাও।\n4. ২ মিনিট ফুটিয়ে নামাও।",
+   "stepsEn": "1. Wash dal, boil with 3 cups water and turmeric.\n2. When soft, add salt and whisk.\n3. Fry garlic and chilli in oil, add as tempering.\n4. Simmer 2 minutes and serve."
+  },
+  {
+   "nameBn": "সবজি খিচুড়ি",
+   "nameEn": "Vegetable Khichuri",
+   "category": "rice",
+   "minutes": 40,
+   "servings": 3,
+   "kcal": 420,
+   "descBn": "এক হাঁড়িতে ভাত, ডাল, সবজি। বৃষ্টির দিনে সেরা।",
+   "descEn": "Rice, dal and vegetables in one pot.",
+   "ingredientsBn": "চাল 1.5 কাপ, মুগ ডাল 0.5 কাপ, আলু 2 টা, গাজর 1 টা, ফুলকপি 1 কাপ, পেঁয়াজ 2 টা, আদা বাটা 1 চা চামচ, হলুদ গুঁড়া 1 চা চামচ, তেল 3 টেবিল চামচ, লবণ 1.5 চা চামচ",
+   "ingredientsEn": "Rice 1.5 cup, Moong dal 0.5 cup, Potato 2 pc, Carrot 1 pc, Cauliflower 1 cup, Onion 2 pc, Ginger paste 1 tsp, Turmeric 1 tsp, Oil 3 tbsp, Salt 1.5 tsp",
+   "stepsBn": "1. চাল আর ডাল ধুয়ে ২০ মিনিট ভিজিয়ে রাখো।\n2. তেলে পেঁয়াজ, আদা, হলুদ কষিয়ে সবজি দাও।\n3. চাল-ডাল দিয়ে ৪ কাপ গরম পানি আর লবণ দাও।\n4. ঢেকে কম আঁচে ২০ মিনিট রান্না করো।\n5. নেড়ে ৫ মিনিট দমে রেখে পরিবেশন করো।",
+   "stepsEn": "1. Wash rice and dal, soak 20 minutes.\n2. Fry onion, ginger, turmeric, add vegetables.\n3. Add rice-dal, 4 cups hot water and salt.\n4. Cover and cook on low 20 minutes.\n5. Rest 5 minutes and serve."
+  },
+  {
+   "nameBn": "মুরগির ঝোল",
+   "nameEn": "Chicken Curry",
+   "category": "curry",
+   "minutes": 45,
+   "servings": 4,
+   "kcal": 380,
+   "descBn": "আলু দিয়ে ঘরোয়া মুরগির ঝোল, মায়ের হাতের স্বাদ।",
+   "descEn": "Homestyle chicken curry with potato.",
+   "ingredientsBn": "মুরগি 800 গ্রাম, আলু 3 টা, পেঁয়াজ বাটা 0.5 কাপ, আদা বাটা 1 টেবিল চামচ, রসুন বাটা 1 টেবিল চামচ, হলুদ গুঁড়া 1 চা চামচ, মরিচ গুঁড়া 1.5 চা চামচ, গরম মসলা 1 চা চামচ, তেল 4 টেবিল চামচ, লবণ 1.5 চা চামচ",
+   "ingredientsEn": "Chicken 800 g, Potato 3 pc, Onion paste 0.5 cup, Ginger paste 1 tbsp, Garlic paste 1 tbsp, Turmeric 1 tsp, Chilli powder 1.5 tsp, Garam masala 1 tsp, Oil 4 tbsp, Salt 1.5 tsp",
+   "stepsBn": "1. মুরগি ধুয়ে লবণ-হলুদ মাখিয়ে রাখো।\n2. তেলে পেঁয়াজ, আদা, রসুন কষাও।\n3. মসলা কষিয়ে মুরগি আর আলু দিয়ে ১০ মিনিট ভুনো।\n4. ২ কাপ পানি দিয়ে ঢেকে ২০ মিনিট রান্না করো।\n5. গরম মসলা ছড়িয়ে নামাও।",
+   "stepsEn": "1. Wash chicken, marinate with salt and turmeric.\n2. Fry onion, ginger and garlic pastes.\n3. Add spices, chicken and potato, fry 10 minutes.\n4. Add 2 cups water, cover, cook 20 minutes.\n5. Finish with garam masala."
+  },
+  {
+   "nameBn": "রুই মাছের ঝোল",
+   "nameEn": "Rui Fish Curry",
+   "category": "curry",
+   "minutes": 35,
+   "servings": 4,
+   "kcal": 290,
+   "descBn": "টমেটো আর ধনেপাতা দিয়ে হালকা মাছের ঝোল।",
+   "descEn": "Light fish curry with tomato and coriander.",
+   "ingredientsBn": "রুই মাছ 600 গ্রাম, টমেটো 2 টা, পেঁয়াজ 2 টা, হলুদ গুঁড়া 1 চা চামচ, মরিচ গুঁড়া 1 চা চামচ, জিরা গুঁড়া 0.5 চা চামচ, ধনেপাতা 3 টেবিল চামচ, তেল 3 টেবিল চামচ, লবণ 1 চা চামচ",
+   "ingredientsEn": "Rui fish 600 g, Tomato 2 pc, Onion 2 pc, Turmeric 1 tsp, Chilli powder 1 tsp, Cumin powder 0.5 tsp, Coriander 3 tbsp, Oil 3 tbsp, Salt 1 tsp",
+   "stepsBn": "1. মাছে লবণ-হলুদ মাখিয়ে হালকা ভেজে নাও।\n2. তেলে পেঁয়াজ, টমেটো আর মসলা কষাও।\n3. ১.৫ কাপ পানি দিয়ে ঝোল ফুটাও।\n4. মাছ দিয়ে ৮ মিনিট রান্না করো।\n5. ধনেপাতা ছড়িয়ে পরিবেশন করো।",
+   "stepsEn": "1. Marinate fish, fry lightly.\n2. Fry onion, tomato and spices.\n3. Add 1.5 cups water, bring to boil.\n4. Add fish, cook 8 minutes.\n5. Garnish with coriander."
+  },
+  {
+   "nameBn": "মিশ্র সবজি ভাজি",
+   "nameEn": "Mixed Vegetable Fry",
+   "category": "veg",
+   "minutes": 20,
+   "servings": 3,
+   "kcal": 140,
+   "descBn": "মৌসুমি সবজি, কম তেলে হালকা ভাজি।",
+   "descEn": "Seasonal vegetables, lightly fried.",
+   "ingredientsBn": "ফুলকপি 1 কাপ, গাজর 1 টা, বরবটি 1 কাপ, আলু 1 টা, পেঁয়াজ 1 টা, হলুদ গুঁড়া 0.5 চা চামচ, তেল 2 টেবিল চামচ, লবণ 0.75 চা চামচ",
+   "ingredientsEn": "Cauliflower 1 cup, Carrot 1 pc, Long beans 1 cup, Potato 1 pc, Onion 1 pc, Turmeric 0.5 tsp, Oil 2 tbsp, Salt 0.75 tsp",
+   "stepsBn": "1. সব সবজি ছোট টুকরো করে কাটো।\n2. তেলে পেঁয়াজ ভেজে সবজি আর হলুদ দাও।\n3. ঢেকে মাঝারি আঁচে ১২ মিনিট রান্না করো, মাঝে নাড়ো।\n4. লবণ দিয়ে আরও ৩ মিনিট ভাজো।",
+   "stepsEn": "1. Cut vegetables into small pieces.\n2. Fry onion, add vegetables and turmeric.\n3. Cover, cook 12 minutes, stir midway.\n4. Add salt, fry 3 more minutes."
+  },
+  {
+   "nameBn": "চিকেন বিরিয়ানি",
+   "nameEn": "Chicken Biryani",
+   "category": "rice",
+   "minutes": 75,
+   "servings": 5,
+   "kcal": 650,
+   "descBn": "বন্ধুদের আড্ডার জন্য ঘরোয়া বিরিয়ানি।",
+   "descEn": "Homestyle biryani for friends.",
+   "ingredientsBn": "পোলাও চাল 3 কাপ, মুরগি 1000 গ্রাম, আলু 4 টা, পেঁয়াজ বেরেস্তা 1 কাপ, টক দই 0.5 কাপ, আদা বাটা 2 টেবিল চামচ, বিরিয়ানি মসলা 2 টেবিল চামচ, ঘি 3 টেবিল চামচ, তেল 4 টেবিল চামচ, লবণ 2 চা চামচ",
+   "ingredientsEn": "Polao rice 3 cup, Chicken 1000 g, Potato 4 pc, Fried onion 1 cup, Yogurt 0.5 cup, Ginger paste 2 tbsp, Biryani masala 2 tbsp, Ghee 3 tbsp, Oil 4 tbsp, Salt 2 tsp",
+   "stepsBn": "1. মুরগি দই, আদা, বিরিয়ানি মসলা দিয়ে ৩০ মিনিট ম্যারিনেট করো।\n2. আলু ভেজে তুলে রাখো, মুরগি কষিয়ে রান্না করো।\n3. চাল ৭০ ভাগ সেদ্ধ করে পানি ঝরাও।\n4. হাঁড়িতে চাল, মুরগি, আলু, বেরেস্তা স্তরে স্তরে সাজাও।\n5. ঘি ছড়িয়ে ঢেকে কম আঁচে ২৫ মিনিট দম দাও।",
+   "stepsEn": "1. Marinate chicken 30 minutes.\n2. Fry potatoes, cook chicken curry.\n3. Parboil rice to 70 percent, drain.\n4. Layer rice, chicken, potato, fried onion.\n5. Add ghee, steam on low 25 minutes."
+  },
+  {
+   "nameBn": "গরুর মাংস ভুনা",
+   "nameEn": "Beef Bhuna",
+   "category": "curry",
+   "minutes": 90,
+   "servings": 5,
+   "kcal": 520,
+   "descBn": "ধীরে কষানো ঘন ঝোলের গরুর মাংস।",
+   "descEn": "Slow-cooked beef in thick gravy.",
+   "ingredientsBn": "গরুর মাংস 1000 গ্রাম, পেঁয়াজ 4 টা, আদা বাটা 2 টেবিল চামচ, রসুন বাটা 2 টেবিল চামচ, হলুদ গুঁড়া 1 চা চামচ, মরিচ গুঁড়া 2 চা চামচ, গরম মসলা 1.5 চা চামচ, তেল 5 টেবিল চামচ, লবণ 2 চা চামচ",
+   "ingredientsEn": "Beef 1000 g, Onion 4 pc, Ginger paste 2 tbsp, Garlic paste 2 tbsp, Turmeric 1 tsp, Chilli powder 2 tsp, Garam masala 1.5 tsp, Oil 5 tbsp, Salt 2 tsp",
+   "stepsBn": "1. মাংস ধুয়ে সব মসলা মাখিয়ে ২০ মিনিট রাখো।\n2. তেলে পেঁয়াজ বাদামি করে মাংস দাও।\n3. ঢেকে কম আঁচে নিজের পানিতে ৪০ মিনিট রান্না করো।\n4. পানি শুকিয়ে এলে ভুনে তেল ছাড়া পর্যন্ত কষাও।\n5. গরম মসলা দিয়ে নামাও।",
+   "stepsEn": "1. Marinate beef with spices 20 minutes.\n2. Brown onion, add beef.\n3. Cook covered on low 40 minutes.\n4. Reduce and fry until oil separates.\n5. Finish with garam masala."
+  },
+  {
+   "nameBn": "ইলিশ ভাজা",
+   "nameEn": "Hilsa Fry",
+   "category": "curry",
+   "minutes": 15,
+   "servings": 2,
+   "kcal": 340,
+   "descBn": "সরিষার তেলে কড়া ইলিশ ভাজা, গরম ভাত চাই।",
+   "descEn": "Crisp hilsa fried in mustard oil.",
+   "ingredientsBn": "ইলিশ মাছ 4 টুকরো, হলুদ গুঁড়া 0.5 চা চামচ, মরিচ গুঁড়া 0.5 চা চামচ, সরিষার তেল 3 টেবিল চামচ, লবণ 0.75 চা চামচ",
+   "ingredientsEn": "Hilsa fish 4 pc, Turmeric 0.5 tsp, Chilli powder 0.5 tsp, Mustard oil 3 tbsp, Salt 0.75 tsp",
+   "stepsBn": "1. মাছে লবণ, হলুদ, মরিচ মাখাও।\n2. সরিষার তেল ধোঁয়া ওঠা পর্যন্ত গরম করো।\n3. মাছ দিয়ে প্রতি পাশ ৩ মিনিট ভাজো।\n4. তেলসহ গরম ভাতে পরিবেশন করো।",
+   "stepsEn": "1. Coat fish with salt and spices.\n2. Heat mustard oil until smoking.\n3. Fry 3 minutes each side.\n4. Serve with hot rice and the oil."
+  },
+  {
+   "nameBn": "লাউ চিংড়ি",
+   "nameEn": "Lau Chingri",
+   "category": "veg",
+   "minutes": 30,
+   "servings": 3,
+   "kcal": 190,
+   "descBn": "হালকা, পুষ্টিকর, রোগীর জন্যও উপযোগী।",
+   "descEn": "Light and nutritious bottle gourd with prawn.",
+   "ingredientsBn": "লাউ 500 গ্রাম, চিংড়ি 200 গ্রাম, পেঁয়াজ 1 টা, হলুদ গুঁড়া 0.5 চা চামচ, জিরা গুঁড়া 0.5 চা চামচ, তেল 2 টেবিল চামচ, লবণ 0.75 চা চামচ",
+   "ingredientsEn": "Bottle gourd 500 g, Prawn 200 g, Onion 1 pc, Turmeric 0.5 tsp, Cumin powder 0.5 tsp, Oil 2 tbsp, Salt 0.75 tsp",
+   "stepsBn": "1. লাউ ছোট টুকরো করে কাটো, চিংড়ি পরিষ্কার করো।\n2. তেলে পেঁয়াজ আর মসলা কষিয়ে চিংড়ি দাও।\n3. লাউ দিয়ে ঢেকে ১৫ মিনিট রান্না করো।\n4. পানি শুকিয়ে এলে নামাও।",
+   "stepsEn": "1. Cut gourd, clean prawns.\n2. Fry onion, spices, add prawn.\n3. Add gourd, cover, cook 15 minutes.\n4. Cook until water reduces."
+  },
+  {
+   "nameBn": "পালং শাক ভাজি",
+   "nameEn": "Spinach Fry",
+   "category": "veg",
+   "minutes": 12,
+   "servings": 2,
+   "kcal": 90,
+   "descBn": "রসুন ফোড়নে পালং শাক, আয়রনে ভরপুর।",
+   "descEn": "Spinach with garlic, rich in iron.",
+   "ingredientsBn": "পালং শাক 300 গ্রাম, রসুন কুচি 5 কোয়া, শুকনো মরিচ 2 টা, তেল 1 টেবিল চামচ, লবণ 0.5 চা চামচ",
+   "ingredientsEn": "Spinach 300 g, Garlic chopped 5 clove, Dried chilli 2 pc, Oil 1 tbsp, Salt 0.5 tsp",
+   "stepsBn": "1. শাক ধুয়ে মোটা করে কাটো।\n2. তেলে রসুন আর শুকনো মরিচ ভাজো।\n3. শাক দিয়ে বড় আঁচে ৪ মিনিট নাড়ো।\n4. লবণ দিয়ে পানি শুকালে নামাও।",
+   "stepsEn": "1. Wash and roughly chop spinach.\n2. Fry garlic and dried chilli.\n3. Add spinach, stir on high heat 4 minutes.\n4. Add salt, cook off water."
+  },
+  {
+   "nameBn": "মুরগির স্যুপ",
+   "nameEn": "Chicken Soup",
+   "category": "healthy",
+   "minutes": 35,
+   "servings": 2,
+   "kcal": 150,
+   "descBn": "জ্বর-সর্দিতে আরামদায়ক হালকা স্যুপ।",
+   "descEn": "Comforting light soup for recovery.",
+   "ingredientsBn": "মুরগির বুকের মাংস 250 গ্রাম, গাজর 1 টা, আদা কুচি 1 চা চামচ, রসুন 3 কোয়া, গোলমরিচ গুঁড়া 0.5 চা চামচ, লবণ 0.75 চা চামচ",
+   "ingredientsEn": "Chicken breast 250 g, Carrot 1 pc, Ginger chopped 1 tsp, Garlic 3 clove, Black pepper 0.5 tsp, Salt 0.75 tsp",
+   "stepsBn": "1. মুরগি, গাজর, আদা, রসুন ৪ কাপ পানিতে সেদ্ধ বসাও।\n2. ২৫ মিনিট কম আঁচে রান্না করো।\n3. মুরগি তুলে ছিঁড়ে আবার স্যুপে দাও।\n4. লবণ-গোলমরিচ দিয়ে গরম পরিবেশন করো।",
+   "stepsEn": "1. Boil chicken, carrot, ginger, garlic in 4 cups water.\n2. Simmer 25 minutes.\n3. Shred chicken, return to soup.\n4. Season and serve hot."
+  },
+  {
+   "nameBn": "নরম খিচুড়ি (রোগীর জন্য)",
+   "nameEn": "Soft Khichuri for Patients",
+   "category": "healthy",
+   "minutes": 35,
+   "servings": 2,
+   "kcal": 310,
+   "descBn": "কম মসলা, বেশি পানি, সহজে হজম হয়।",
+   "descEn": "Low spice, soft and easy to digest.",
+   "ingredientsBn": "চাল 0.75 কাপ, মসুর ডাল 0.5 কাপ, গাজর 1 টা, আলু 1 টা, হলুদ গুঁড়া 0.25 চা চামচ, ঘি 1 চা চামচ, লবণ 0.5 চা চামচ",
+   "ingredientsEn": "Rice 0.75 cup, Red lentils 0.5 cup, Carrot 1 pc, Potato 1 pc, Turmeric 0.25 tsp, Ghee 1 tsp, Salt 0.5 tsp",
+   "stepsBn": "1. চাল-ডাল ধুয়ে ৫ কাপ পানি দিয়ে বসাও।\n2. গাজর, আলু, হলুদ দিয়ে ২৫ মিনিট রান্না করো।\n3. নরম হয়ে এলে লবণ আর ঘি মেশাও।\n4. কুসুম গরম পরিবেশন করো।",
+   "stepsEn": "1. Boil rice-dal in 5 cups water.\n2. Add vegetables and turmeric, cook 25 minutes.\n3. When soft, add salt and ghee.\n4. Serve warm."
+  },
+  {
+   "nameBn": "ডিম নুডলস",
+   "nameEn": "Egg Noodles",
+   "category": "quick",
+   "minutes": 15,
+   "servings": 1,
+   "kcal": 450,
+   "descBn": "রাত জেগে পড়ার সঙ্গী, ১৫ মিনিটে তৈরি।",
+   "descEn": "Late-night study companion in 15 minutes.",
+   "ingredientsBn": "নুডলস 1 প্যাকেট, ডিম 1 টা, গাজর কুচি 0.5 কাপ, পেঁয়াজ 1 টা, সয়া সস 1 টেবিল চামচ, তেল 1 টেবিল চামচ",
+   "ingredientsEn": "Noodles 1 pack, Egg 1 pc, Carrot julienned 0.5 cup, Onion 1 pc, Soy sauce 1 tbsp, Oil 1 tbsp",
+   "stepsBn": "1. নুডলস সেদ্ধ করে পানি ঝরাও।\n2. তেলে ডিম ভেজে তুলে রাখো।\n3. পেঁয়াজ-গাজর ভেজে নুডলস আর সয়া সস দাও।\n4. ডিম মিশিয়ে ২ মিনিট নেড়ে নামাও।",
+   "stepsEn": "1. Boil noodles, drain.\n2. Scramble egg, set aside.\n3. Fry onion-carrot, add noodles and soy sauce.\n4. Mix egg, toss 2 minutes."
+  },
+  {
+   "nameBn": "দুধ পায়েস",
+   "nameEn": "Milk Payesh",
+   "category": "sweet",
+   "minutes": 40,
+   "servings": 4,
+   "kcal": 280,
+   "descBn": "ঘন দুধে চালের পায়েস, উৎসবের স্বাদ।",
+   "descEn": "Rich rice pudding in thickened milk.",
+   "ingredientsBn": "দুধ 1 লিটার, পোলাও চাল 0.25 কাপ, চিনি 0.5 কাপ, এলাচ 3 টা, কিসমিস 2 টেবিল চামচ",
+   "ingredientsEn": "Milk 1 litre, Polao rice 0.25 cup, Sugar 0.5 cup, Cardamom 3 pc, Raisins 2 tbsp",
+   "stepsBn": "1. দুধ জ্বাল দিয়ে ঘন করো, মাঝে নাড়ো।\n2. চাল ধুয়ে দুধে দিয়ে কম আঁচে রান্না করো।\n3. চাল সেদ্ধ হলে চিনি আর এলাচ দাও।\n4. কিসমিস ছড়িয়ে ঠান্ডা করে পরিবেশন করো।",
+   "stepsEn": "1. Reduce milk, stirring often.\n2. Add washed rice, cook on low.\n3. Add sugar and cardamom when rice is soft.\n4. Top with raisins, serve chilled."
+  },
+  {
+   "nameBn": "পরোটা ও ডিম ভাজি",
+   "nameEn": "Paratha and Egg Fry",
+   "category": "breakfast",
+   "minutes": 25,
+   "servings": 2,
+   "kcal": 520,
+   "descBn": "সকালের নাশতায় গরম পরোটা, ডিম আর চা।",
+   "descEn": "Hot paratha, egg and tea for breakfast.",
+   "ingredientsBn": "আটা 2 কাপ, ডিম 2 টা, তেল 3 টেবিল চামচ, লবণ 0.5 চা চামচ",
+   "ingredientsEn": "Flour 2 cup, Egg 2 pc, Oil 3 tbsp, Salt 0.5 tsp",
+   "stepsBn": "1. আটা, লবণ আর পানি দিয়ে নরম খামির বানাও।\n2. গোল করে বেলে তেলে দুই পাশ ভাজো।\n3. ডিম ভেজে পরোটার সঙ্গে পরিবেশন করো।",
+   "stepsEn": "1. Make soft dough with flour, salt and water.\n2. Roll out and fry both sides in oil.\n3. Fry eggs and serve with paratha."
+  },
+  {
+   "nameBn": "খিচুড়ি ও ডিম ভুনা",
+   "nameEn": "Khichuri and Egg Bhuna",
+   "category": "rice",
+   "minutes": 45,
+   "servings": 3,
+   "kcal": 560,
+   "descBn": "বর্ষার দিনে বাংলাদেশের ঘরে ঘরে খিচুড়ি।",
+   "descEn": "Monsoon khichuri in Bangladeshi homes.",
+   "ingredientsBn": "চাল 2 কাপ, মসুর ডাল 1 কাপ, ডিম 3 টা, পেঁয়াজ 2 টা, হলুদ 1 চা চামচ",
+   "ingredientsEn": "Rice 2 cup, Masoor dal 1 cup, Egg 3 pc, Onion 2 pc, Turmeric 1 tsp",
+   "stepsBn": "1. চাল ডাল ধুয়ে পানি, হলুদ, লবণ দিয়ে বসাও।\n2. ডিম সেদ্ধ করে পেঁয়াজ মসলায় ভুনো।\n3. গরম খিচুড়ির সঙ্গে ডিম দাও।",
+   "stepsEn": "1. Cook rice and dal with water, turmeric and salt.\n2. Boil eggs and bhuna with onion spices.\n3. Serve eggs with hot khichuri."
+  },
+  {
+   "nameBn": "সাতকরা দিয়ে গরুর মাংস",
+   "nameEn": "Beef with Satkora",
+   "category": "regional",
+   "minutes": 90,
+   "servings": 5,
+   "kcal": 540,
+   "descBn": "সিলেট অঞ্চলের পরিচিত সাতকরার টক ঘ্রাণ।",
+   "descEn": "Sylhet region satkora citrus flavour.",
+   "ingredientsBn": "গরুর মাংস 1 কেজি, সাতকরা 1 টা, পেঁয়াজ 4 টা, আদা রসুন বাটা 2 টেবিল চামচ",
+   "ingredientsEn": "Beef 1 kg, Satkora 1 pc, Onion 4 pc, Ginger garlic paste 2 tbsp",
+   "stepsBn": "1. মাংস মসলা দিয়ে কষাও।\n2. নরম হলে সাতকরার খোসা টুকরো দাও।\n3. ঝোল ঘন হলে নামাও।",
+   "stepsEn": "1. Cook beef with spices.\n2. Add satkora peel pieces when tender.\n3. Reduce gravy and serve."
+  },
+  {
+   "nameBn": "চুইঝাল দিয়ে মাংস",
+   "nameEn": "Meat with Chuijhal",
+   "category": "regional",
+   "minutes": 90,
+   "servings": 5,
+   "kcal": 550,
+   "descBn": "খুলনা অঞ্চলের চুইঝালের ঝাঁঝালো স্বাদ।",
+   "descEn": "Khulna region chuijhal heat.",
+   "ingredientsBn": "মাংস 1 কেজি, চুইঝাল 4 টুকরো, পেঁয়াজ 4 টা, রসুন 1 টা",
+   "ingredientsEn": "Meat 1 kg, Chuijhal 4 pc, Onion 4 pc, Garlic 1 pc",
+   "stepsBn": "1. মাংস মসলা দিয়ে কষাও।\n2. চুইঝাল টুকরো দিয়ে ধীরে রান্না করো।\n3. ঝোল মাখা হলে পরিবেশন করো।",
+   "stepsEn": "1. Cook meat with spices.\n2. Slow cook with chuijhal pieces.\n3. Serve when gravy coats meat."
+  },
+  {
+   "nameBn": "মেজবানি গরুর মাংস",
+   "nameEn": "Mezban Beef",
+   "category": "regional",
+   "minutes": 120,
+   "servings": 6,
+   "kcal": 580,
+   "descBn": "চট্টগ্রামের মেজবান ঐতিহ্যের ঝাল মাংস।",
+   "descEn": "Chattogram mezban tradition spicy beef.",
+   "ingredientsBn": "গরুর মাংস 1 কেজি, শুকনো মরিচ 8 টা, পেঁয়াজ 5 টা, সরিষার তেল 0.5 কাপ",
+   "ingredientsEn": "Beef 1 kg, Dry chilli 8 pc, Onion 5 pc, Mustard oil 0.5 cup",
+   "stepsBn": "1. সব মসলা মাংসে মাখাও।\n2. ধীরে কষিয়ে নরম করো।\n3. ভাতের সঙ্গে গরম দাও।",
+   "stepsEn": "1. Mix all spices into beef.\n2. Slow cook until tender.\n3. Serve hot with rice."
+  },
+  {
+   "nameBn": "ইলিশ পোলাও",
+   "nameEn": "Hilsa Polao",
+   "category": "rice",
+   "minutes": 60,
+   "servings": 4,
+   "kcal": 620,
+   "descBn": "নদীর ইলিশ আর সুগন্ধি পোলাও।",
+   "descEn": "River hilsa with fragrant polao.",
+   "ingredientsBn": "ইলিশ 4 টুকরো, পোলাও চাল 3 কাপ, পেঁয়াজ বেরেস্তা 1 কাপ, ঘি 2 টেবিল চামচ",
+   "ingredientsEn": "Hilsa 4 pc, Polao rice 3 cup, Fried onion 1 cup, Ghee 2 tbsp",
+   "stepsBn": "1. ইলিশ হালকা ভেজে তুলো।\n2. চাল ঘি মসলায় ভেজে পানি দাও।\n3. ইলিশ বসিয়ে দমে রাখো।",
+   "stepsEn": "1. Lightly fry hilsa.\n2. Fry rice in ghee spices, add water.\n3. Place hilsa on top and steam."
+  },
+  {
+   "nameBn": "আলুর চপ",
+   "nameEn": "Aloo Chop",
+   "category": "snack",
+   "minutes": 30,
+   "servings": 4,
+   "kcal": 320,
+   "descBn": "বিকেলের চায়ের সঙ্গে গরম আলুর চপ।",
+   "descEn": "Hot aloo chop with evening tea.",
+   "ingredientsBn": "আলু 4 টা, বেসন 1 কাপ, পেঁয়াজ 1 টা, কাঁচা মরিচ 3 টা",
+   "ingredientsEn": "Potato 4 pc, Gram flour 1 cup, Onion 1 pc, Green chilli 3 pc",
+   "stepsBn": "1. আলু সেদ্ধ করে মসলা মাখাও।\n2. চপ আকারে বেসনে ডুবাও।\n3. তেলে সোনালি ভাজো।",
+   "stepsEn": "1. Mash potato with spices.\n2. Shape chops and coat in batter.\n3. Fry golden in oil."
+  },
+  {
+   "nameBn": "পেঁয়াজু",
+   "nameEn": "Piyaju",
+   "category": "snack",
+   "minutes": 25,
+   "servings": 4,
+   "kcal": 300,
+   "descBn": "রোজা আর বর্ষায় পেঁয়াজুর কদর আলাদা।",
+   "descEn": "Piyaju for Ramadan and monsoon.",
+   "ingredientsBn": "মসুর ডাল বাটা 1 কাপ, পেঁয়াজ কুচি 2 কাপ, কাঁচা মরিচ 4 টা, হলুদ 0.5 চা চামচ",
+   "ingredientsEn": "Masoor dal paste 1 cup, Onion chopped 2 cup, Green chilli 4 pc, Turmeric 0.5 tsp",
+   "stepsBn": "1. সব উপকরণ মাখাও।\n2. ছোট ছোট করে তেলে ছাড়ো।\n3. মচমচে হলে তুলো।",
+   "stepsEn": "1. Mix everything.\n2. Drop small portions in oil.\n3. Lift when crisp."
+  },
+  {
+   "nameBn": "চিতই পিঠা",
+   "nameEn": "Chitoi Pitha",
+   "category": "breakfast",
+   "minutes": 30,
+   "servings": 4,
+   "kcal": 260,
+   "descBn": "শীতের সকালে চিতই পিঠা আর ভর্তা।",
+   "descEn": "Winter morning chitoi pitha with bhorta.",
+   "ingredientsBn": "চালের গুঁড়া 2 কাপ, লবণ 0.5 চা চামচ, পানি 2 কাপ",
+   "ingredientsEn": "Rice flour 2 cup, Salt 0.5 tsp, Water 2 cup",
+   "stepsBn": "1. চালের গুঁড়া পানি লবণে গোলাও।\n2. গরম ছাঁচে ঢেলে ঢাকনা দাও।\n3. ফুলে উঠলে ভর্তা দিয়ে খাও।",
+   "stepsEn": "1. Mix rice flour, water and salt.\n2. Pour into hot mould and cover.\n3. Serve risen pitha with bhorta."
+  },
+  {
+   "nameBn": "ভাপা পিঠা",
+   "nameEn": "Bhapa Pitha",
+   "category": "sweet",
+   "minutes": 35,
+   "servings": 4,
+   "kcal": 340,
+   "descBn": "খেজুরের গুড় আর নারকেলে শীতের ভাপা পিঠা।",
+   "descEn": "Winter bhapa pitha with date jaggery and coconut.",
+   "ingredientsBn": "চালের গুঁড়া 2 কাপ, খেজুরের গুড় 0.5 কাপ, নারকেল কোরা 1 কাপ",
+   "ingredientsEn": "Rice flour 2 cup, Date jaggery 0.5 cup, Grated coconut 1 cup",
+   "stepsBn": "1. চালের গুঁড়া ঝরঝরে করো।\n2. গুড় নারকেল মাঝে দিয়ে ছাঁচে ভরো।\n3. ভাপে সেদ্ধ করে নামাও।",
+   "stepsEn": "1. Make rice flour crumbly.\n2. Fill mould with jaggery coconut centre.\n3. Steam and serve."
+  },
+  {
+   "nameBn": "কাঁচকলা ভর্তা",
+   "nameEn": "Raw Banana Bhorta",
+   "category": "veg",
+   "minutes": 20,
+   "servings": 3,
+   "kcal": 170,
+   "descBn": "কম খরচে পুষ্টিকর গ্রামবাংলার ভর্তা।",
+   "descEn": "Low cost nutritious village bhorta.",
+   "ingredientsBn": "কাঁচকলা 3 টা, সরিষার তেল 1 টেবিল চামচ, শুকনো মরিচ 2 টা, পেঁয়াজ 1 টা",
+   "ingredientsEn": "Raw banana 3 pc, Mustard oil 1 tbsp, Dry chilli 2 pc, Onion 1 pc",
+   "stepsBn": "1. কাঁচকলা সেদ্ধ করো।\n2. তেল মরিচ পেঁয়াজে মাখাও।\n3. ভাতের সঙ্গে দাও।",
+   "stepsEn": "1. Boil raw banana.\n2. Mash with oil chilli onion.\n3. Serve with rice."
+  },
+  {
+   "nameBn": "ডাবের পানি ও ফলের সালাদ",
+   "nameEn": "Coconut Water Fruit Salad",
+   "category": "healthy",
+   "minutes": 15,
+   "servings": 2,
+   "kcal": 160,
+   "descBn": "গরমে হালকা, রোগীর জন্যও সহজ।",
+   "descEn": "Light in heat, easy for patients.",
+   "ingredientsBn": "ডাবের পানি 2 কাপ, কলা 1 টা, পেঁপে 1 কাপ, লেবু 0.5 টা",
+   "ingredientsEn": "Coconut water 2 cup, Banana 1 pc, Papaya 1 cup, Lemon 0.5 pc",
+   "stepsBn": "1. ফল ছোট করে কাটো।\n2. ডাবের পানি আর লেবু মেশাও।\n3. ঠান্ডা পরিবেশন করো।",
+   "stepsEn": "1. Cut fruit small.\n2. Mix coconut water and lemon.\n3. Serve cool."
+  }
+ ],
+ "guides": [
+  {
+   "page": "home",
+   "titleBn": "আজ কী রান্না হবে ঠিক করো",
+   "titleEn": "Decide today's cooking",
+   "bodyBn": "ঘরে থাকা উপকরণ দেখে রেসিপি বাছো, বাজার লিস্টে ঘাটতি যোগ করো।",
+   "bodyEn": "Pick a recipe from what is at home, add missing items to bazar."
+  },
+  {
+   "page": "home",
+   "titleBn": "মেস বা পরিবারের হিসাব রাখো",
+   "titleEn": "Keep mess or family accounts",
+   "bodyBn": "মিল, বাজার খরচ আর জমা এক জায়গায় রাখলে মাস শেষে ঝামেলা থাকে না।",
+   "bodyEn": "Meals, bazar cost and deposits in one place means no month-end fight."
+  },
+  {
+   "page": "home",
+   "titleBn": "জেলার খাবার খুঁজো",
+   "titleEn": "Find food in your district",
+   "bodyBn": "ডিরেক্টরিতে জেলা আর ধরন বেছে হোটেল, ক্যাটারিং, ক্লাব, মেস খুঁজো।",
+   "bodyEn": "Filter directory by district and type for hotel, catering, club, mess."
+  },
+  {
+   "page": "home",
+   "titleBn": "Rannaghor কি ফ্রি?",
+   "titleEn": "Is Rannaghor free?",
+   "bodyBn": "মূল সেবা ফ্রি। নমুনা দাম নমুনাই, আসল দাম সেবাদাতার সঙ্গে নিশ্চিত করো।",
+   "bodyEn": "Core service is free. Sample prices are samples, confirm real price with provider."
+  },
+  {
+   "page": "home",
+   "titleBn": "অ্যাকাউন্ট লাগবে?",
+   "titleEn": "Do I need an account?",
+   "bodyBn": "না, অ্যাকাউন্ট ছাড়াই শুরু করা যায়, তথ্য এই ডিভাইসে থাকে।",
+   "bodyEn": "No, start without an account, data stays on this device."
+  },
+  {
+   "page": "recipes",
+   "titleBn": "ঋতু বুঝে রান্না",
+   "titleEn": "Cook by season",
+   "bodyBn": "শীতে পিঠা ও সবজি, বর্ষায় খিচুড়ি ইলিশ, গ্রীষ্মে আম কাঁঠাল। মৌসুমি জিনিস সস্তা ও টাটকা।",
+   "bodyEn": "Winter pitha and veg, monsoon khichuri hilsa, summer mango jackfruit. Seasonal is cheaper and fresher."
+  },
+  {
+   "page": "recipes",
+   "titleBn": "কম খরচে পুষ্টি",
+   "titleEn": "Nutrition on low cost",
+   "bodyBn": "ডাল, ডিম, ছোট মাছ, শাক আর মৌসুমি সবজিতে কম খরচে ভালো পুষ্টি মেলে।",
+   "bodyEn": "Dal, egg, small fish, greens and seasonal veg give good nutrition cheaply."
+  },
+  {
+   "page": "recipes",
+   "titleBn": "রান্নাঘর নিরাপত্তা",
+   "titleEn": "Kitchen safety",
+   "bodyBn": "গ্যাসের চুলা বন্ধ করে বের হও, তেল গরমে পানি দিও না, ছুরি ধুয়ে শুকিয়ে রাখো।",
+   "bodyEn": "Turn gas off before leaving, never add water to hot oil, dry knives after washing."
+  },
+  {
+   "page": "recipes",
+   "titleBn": "পরিমাণ বাড়াবো কীভাবে?",
+   "titleEn": "How to scale servings?",
+   "bodyBn": "রেসিপিতে পরিবেশন সংখ্যা বাড়ালে উপকরণ নিজে নিজে হিসাব হয়।",
+   "bodyEn": "Increase servings in the recipe and ingredients scale automatically."
+  },
+  {
+   "page": "recipes",
+   "titleBn": "উপকরণ না থাকলে?",
+   "titleEn": "Missing an ingredient?",
+   "bodyBn": "ঘরে থাকা জিনিস প্যান্ট্রিতে দিলে মিলিয়ে রেসিপি সাজেশন পাবে।",
+   "bodyEn": "Add pantry items to get matching recipe suggestions."
+  },
+  {
+   "page": "directory",
+   "titleBn": "ভালো হোটেল চেনা",
+   "titleEn": "Choosing a good hotel",
+   "bodyBn": "পরিষ্কার রান্নাঘর, টাটকা খাবার, দাম লেখা আছে কিনা আর ভিড়ের সময় খাবার গরম কিনা দেখো।",
+   "bodyEn": "Check clean kitchen, fresh food, written prices and hot food at busy time."
+  },
+  {
+   "page": "directory",
+   "titleBn": "অর্ডারের আগে",
+   "titleEn": "Before ordering",
+   "bodyBn": "দাম, ডেলিভারি চার্জ আর সময় ফোনে নিশ্চিত করো। অগ্রিম টাকা দেওয়ার আগে সাবধান।",
+   "bodyEn": "Confirm price, delivery charge and time by phone. Be careful with advance money."
+  },
+  {
+   "page": "directory",
+   "titleBn": "নিজের ব্যবসা যোগ",
+   "titleEn": "Add your business",
+   "bodyBn": "নাম, জেলা, এলাকা, মোবাইল, খোলার সময় আর মেনু দামসহ যোগ করো।",
+   "bodyEn": "Add name, district, area, mobile, opening time and menu with prices."
+  },
+  {
+   "page": "directory",
+   "titleBn": "নমুনা তালিকা মানে কী?",
+   "titleEn": "What is a sample listing?",
+   "bodyBn": "নমুনা লেখা তালিকা উদাহরণ মাত্র, আসল ব্যবসা নয়, দামও আনুমানিক।",
+   "bodyEn": "Sample listings are examples only, not real businesses, prices estimated."
+  },
+  {
+   "page": "directory",
+   "titleBn": "ক্লাব বা ক্যাফে আছে?",
+   "titleEn": "Clubs and cafes?",
+   "bodyBn": "হ্যাঁ, রেস্টুরেন্ট, হোটেল, ক্যাটারিং, ক্লাব, ক্যাফে, বেকারি, মিষ্টি, চা, ফুড কোর্ট, কমিউনিটি কিচেন সব ধরন আছে।",
+   "bodyEn": "Yes, restaurant, hotel, catering, club, cafe, bakery, sweet, tea, food court, community kitchen."
+  },
+  {
+   "page": "mess",
+   "titleBn": "মিল রেট হিসাব",
+   "titleEn": "Meal rate calculation",
+   "bodyBn": "মোট বাজার খরচ ভাগ মোট মিল সমান মিল রেট। প্রত্যেকের বিল মিল গুণ রেট।",
+   "bodyEn": "Total bazar cost divided by total meals is meal rate. Bill is meals times rate."
+  },
+  {
+   "page": "mess",
+   "titleBn": "বাজার রোটেশন",
+   "titleEn": "Bazar rotation",
+   "bodyBn": "সপ্তাহে পালা করে বাজার করলে কারও উপর চাপ পড়ে না, রসিদ ছবি তুলে রাখো।",
+   "bodyEn": "Rotate bazar weekly so nobody is burdened, keep receipt photos."
+  },
+  {
+   "page": "mess",
+   "titleBn": "খালা ও গ্যাস বিল",
+   "titleEn": "Cook and gas bill",
+   "bodyBn": "রান্নার খালার বেতন, গ্যাস, পানি, বাসা ভাড়ার অংশ আলাদা খাতে লিখে রাখো।",
+   "bodyEn": "Record cook wages, gas, water and rent share in separate heads."
+  },
+  {
+   "page": "mess",
+   "titleBn": "অর্ধেক মিল কীভাবে?",
+   "titleEn": "How to count half meal?",
+   "bodyBn": "Pro মিল গ্রিডে পুরো মিল ১, অর্ধেক ½, বন্ধ ০ দাও।",
+   "bodyEn": "In Pro meal grid use full 1, half ½, off 0."
+  },
+  {
+   "page": "mess",
+   "titleBn": "মাস শেষে হিসাব?",
+   "titleEn": "Month-end accounts?",
+   "bodyBn": "জমা থেকে বিল বাদ দিলে পাওনা বা ফেরত নিজে দেখাবে।",
+   "bodyEn": "Deposit minus bill shows due or refund automatically."
+  },
+  {
+   "page": "catering",
+   "titleBn": "অতিথি সংখ্যা হিসাব",
+   "titleEn": "Guest count planning",
+   "bodyBn": "দাওয়াতের তালিকা থেকে শিশু আলাদা ধরো, শেষ মুহূর্তের জন্য কিছু বাড়তি রাখো।",
+   "bodyEn": "Count children separately from invite list, keep a little extra for last minute."
+  },
+  {
+   "page": "catering",
+   "titleBn": "মেনু সাজানো",
+   "titleEn": "Menu planning",
+   "bodyBn": "কাচ্চি বা পোলাও, রোস্ট, কাবাব, বোরহানি, সালাদ, ফিরনি বা দই, ঋতু অনুযায়ী ফল।",
+   "bodyEn": "Kacchi or polao, roast, kebab, borhani, salad, firni or doi, seasonal fruit."
+  },
+  {
+   "page": "catering",
+   "titleBn": "অগ্রিম ও বাকি",
+   "titleEn": "Advance and balance",
+   "bodyBn": "অগ্রিম, বাকি আর বিকাশ নগদ রেকর্ড লিখে রাখো, রসিদ ছাড়া বড় টাকা দিও না।",
+   "bodyEn": "Record advance, balance and bKash Nagad, never pay big money without receipt."
+  },
+  {
+   "page": "catering",
+   "titleBn": "জনপ্রতি হিসাব কীভাবে?",
+   "titleEn": "Per-person cost?",
+   "bodyBn": "মোট খরচ ভাগ অতিথি সংখ্যা। Pro পেজে নিজে হিসাব করে প্রিন্ট করা যায়।",
+   "bodyEn": "Total cost divided by guests. Pro page calculates and prints."
+  },
+  {
+   "page": "catering",
+   "titleBn": "বিয়ে ছাড়া অর্ডার হয়?",
+   "titleEn": "Beyond weddings?",
+   "bodyBn": "ঈদ, পূজা, অফিস, মেস, জন্মদিন, মেজবান সব অনুষ্ঠানের হিসাব রাখা যায়।",
+   "bodyEn": "Eid, Puja, office, mess, birthday, mejban, all events."
+  },
+  {
+   "page": "bazar",
+   "titleBn": "সকালের বাজার",
+   "titleEn": "Morning bazar",
+   "bodyBn": "সকালে মাছ সবজি টাটকা থাকে, হাটের দিনে দাম যাচাই করে লিস্ট ধরে কেনো।",
+   "bodyEn": "Fish and veg are fresh in morning, check haat day prices and buy by list."
+  },
+  {
+   "page": "bazar",
+   "titleBn": "মৌসুমি কেনাকাটা",
+   "titleEn": "Seasonal buying",
+   "bodyBn": "মৌসুমে আম, লিচু, ইলিশ, শীতের সবজি সস্তা। মৌসুমের বাইরে দাম বেশি, স্বাদ কম।",
+   "bodyEn": "Mango, litchi, hilsa, winter veg are cheap in season. Off-season costs more, tastes less."
+  },
+  {
+   "page": "bazar",
+   "titleBn": "অপচয় কমানো",
+   "titleEn": "Waste less",
+   "bodyBn": "সপ্তাহের মিল প্ল্যান করে বাজার করলে খাবার নষ্ট হয় না, টাকা বাঁচে।",
+   "bodyEn": "Plan weekly meals before bazar to waste less and save money."
+  },
+  {
+   "page": "bazar",
+   "titleBn": "লিস্ট সেভ থাকে?",
+   "titleEn": "Is list saved?",
+   "bodyBn": "হ্যাঁ, বাজার লিস্ট এই ডিভাইসে সেভ থাকে, কেনা হলে টিক দাও।",
+   "bodyEn": "Yes, bazar list saves on this device, tick when bought."
+  },
+  {
+   "page": "bazar",
+   "titleBn": "মিল প্ল্যান কোথায়?",
+   "titleEn": "Where is meal plan?",
+   "bodyBn": "বাজার পেজেই সপ্তাহের মিল প্ল্যান আছে, দিন বেছে রেসিপি বসাও।",
+   "bodyEn": "Weekly meal plan is on bazar page, pick a day and set recipe."
+  },
+  {
+   "page": "platform",
+   "titleBn": "সবাই এক সিস্টেমে",
+   "titleEn": "Everyone in one system",
+   "bodyBn": "ছাত্র, ব্যাচেলর, রোগী, পরিবার, হোটেল, দোকান, ক্যাটারিং, ক্লাব, মেস, সবার কাজ এক জায়গায়।",
+   "bodyEn": "Student, bachelor, patient, family, hotel, shop, catering, club, mess, all in one place."
+  },
+  {
+   "page": "platform",
+   "titleBn": "গরীব বড়লোক সবার",
+   "titleEn": "For rich and poor",
+   "bodyBn": "কম ডেটা, ছোট ফোন, বাংলা প্রথম, মূল সেবা ফ্রি, যাতে সবাই ব্যবহার করতে পারে।",
+   "bodyEn": "Low data, small phone, Bangla first, free core, so everyone can use it."
+  },
+  {
+   "page": "platform",
+   "titleBn": "বিশ্ব পরে, বাংলাদেশ আগে",
+   "titleEn": "Bangladesh first",
+   "bodyBn": "আগে ৬৪ জেলা ঠিকমতো, পরে বিশ্বের কথা। শিকড় বাংলাদেশেই।",
+   "bodyEn": "First 64 districts done right, world later. Roots stay in Bangladesh."
+  },
+  {
+   "page": "platform",
+   "titleBn": "রোগীর ডায়েট কোথায়?",
+   "titleEn": "Patient diet where?",
+   "bodyBn": "প্ল্যাটফর্ম পেজে রোগীর ডায়েট প্ল্যান আছে, সাধারণ তথ্য, ডাক্তারের পরামর্শই শেষ কথা।",
+   "bodyEn": "Patient diet plan is on platform page, general info, doctor advice is final."
+  },
+  {
+   "page": "platform",
+   "titleBn": "অর্ডার ট্র্যাকিং?",
+   "titleEn": "Order tracking?",
+   "bodyBn": "অর্ডার অনুরোধের ধাপ দেখা যায়, আসল নিশ্চিতকরণ সেবাদাতা দেবে।",
+   "bodyEn": "Order request steps are visible, real confirmation comes from provider."
+  },
+  {
+   "page": "pro",
+   "titleBn": "মেস Pro",
+   "titleEn": "Mess Pro",
+   "bodyBn": "৩১ দিনের মিল গ্রিড, বাজার রোটেশন, নোটিশ আর মাসিক রিপোর্ট প্রিন্ট।",
+   "bodyEn": "31-day meal grid, bazar rotation, notice and monthly report print."
+  },
+  {
+   "page": "pro",
+   "titleBn": "দোকান ও হোটেল Pro",
+   "titleEn": "Shop and hotel Pro",
+   "bodyBn": "স্টক, কম স্টক সতর্কতা, খাতা বাকি, টেবিল অবস্থা, রান্নাঘরের লাইন, দিনের বিক্রি।",
+   "bodyEn": "Stock, low-stock warning, khata due, table status, kitchen queue, daily sales."
+  },
+  {
+   "page": "pro",
+   "titleBn": "ব্যাকআপ",
+   "titleEn": "Backup",
+   "bodyBn": "সব তথ্য JSON ফাইলে রপ্তানি করে রাখো, ফোন বদলালে আমদানি করো।",
+   "bodyEn": "Export all data as JSON, import when changing phone."
+  },
+  {
+   "page": "pro",
+   "titleBn": "Pro কি আলাদা টাকা?",
+   "titleEn": "Does Pro cost extra?",
+   "bodyBn": "এই ওয়েবসাইটে Pro টুল এই ডিভাইসেই চলে, পেমেন্ট গেটওয়ে নেই।",
+   "bodyEn": "Pro tools run on this device, no payment gateway."
+  },
+  {
+   "page": "pro",
+   "titleBn": "তথ্য কোথায় থাকে?",
+   "titleEn": "Where is data?",
+   "bodyBn": "সব তথ্য এই ডিভাইসের ব্রাউজারে, সার্ভারে পাঠানো হয় না।",
+   "bodyEn": "All data in this device browser, not sent to a server."
+  },
+  {
+   "page": "company",
+   "titleBn": "আমাদের কথা",
+   "titleEn": "About us",
+   "bodyBn": "বাংলাদেশের সব স্তরের মানুষের খাবার, মেস আর ছোট ব্যবসা এক সিস্টেমে আনা।",
+   "bodyEn": "Bringing food, mess and small business of all levels of Bangladesh into one system."
+  },
+  {
+   "page": "company",
+   "titleBn": "সততা",
+   "titleEn": "Honesty",
+   "bodyBn": "নমুনা তালিকা নমুনা লেখা, ভুয়া ব্যবহারকারী সংখ্যা, ভুয়া রিভিউ বা ভুয়া ব্যবসা আসল বলে দেখানো হয় না।",
+   "bodyEn": "Samples labelled, no fake user counts, fake reviews or fake businesses as real."
+  },
+  {
+   "page": "company",
+   "titleBn": "যোগাযোগ",
+   "titleEn": "Contact",
+   "bodyBn": "প্রশ্ন, সমস্যা বা ব্যবসা যোগ করতে ইমেইল করো, বাংলা লিখলেই হবে।",
+   "bodyEn": "Email for questions, problems or adding a business, Bangla is fine."
+  },
+  {
+   "page": "company",
+   "titleBn": "Rannaghor কোথা থেকে?",
+   "titleEn": "Where is Rannaghor from?",
+   "bodyBn": "বাংলাদেশ থেকে শুরু, ৬৪ জেলা, ৮ বিভাগ, বাংলা প্রথম।",
+   "bodyEn": "Starting from Bangladesh, 64 districts, 8 divisions, Bangla first."
+  },
+  {
+   "page": "company",
+   "titleBn": "লোগো ব্যবহার?",
+   "titleEn": "Logo use?",
+   "bodyBn": "সংবাদ বা পরিচিতির জন্য আগে ইমেইলে অনুমতি নাও।",
+   "bodyEn": "Ask by email before news or identity use."
+  }
+ ],
+ "bazarItems": [
+  "চাল",
+  "ডাল",
+  "ডিম",
+  "পেঁয়াজ",
+  "রসুন",
+  "আদা",
+  "হলুদ",
+  "মরিচ",
+  "লবণ",
+  "তেল",
+  "আলু",
+  "সবজি",
+  "মাছ",
+  "মুরগি",
+  "আটা",
+  "চিনি",
+  "দুধ",
+  "চা পাতা"
+ ],
+ "diet": [
+  {
+   "titleBn": "ডায়াবেটিস",
+   "titleEn": "Diabetes",
+   "bodyBn": "চিনি কমাও, শাকসবজি ও ডাল বাড়াও।",
+   "bodyEn": "Reduce sugar, add vegetables and dal."
+  },
+  {
+   "titleBn": "কিডনি",
+   "titleEn": "Kidney",
+   "bodyBn": "লবণ কম রাখো, ডাক্তারের সীমা মানো।",
+   "bodyEn": "Keep salt low and follow doctor limits."
+  },
+  {
+   "titleBn": "গ্যাস্ট্রিক",
+   "titleEn": "Gastric",
+   "bodyBn": "ঝাল ও ভাজা এড়াও।",
+   "bodyEn": "Avoid spicy and fried food."
+  },
+  {
+   "titleBn": "হার্ট",
+   "titleEn": "Heart",
+   "bodyBn": "তেল, লবণ ও লাল মাংস কমাও।",
+   "bodyEn": "Reduce oil, salt and red meat."
+  }
+ ],
+ "company": [
+  {
+   "titleBn": "আমাদের সম্পর্কে",
+   "titleEn": "About",
+   "bodyBn": "বাংলাদেশের সবার জন্য রেসিপি, মেস, ক্যাটারিং ও ডিরেক্টরি।",
+   "bodyEn": "Recipes, mess, catering and directory for everyone in Bangladesh."
+  },
+  {
+   "titleBn": "যোগাযোগ",
+   "titleEn": "Contact",
+   "bodyBn": "hello@zexibo.com",
+   "bodyEn": "hello@zexibo.com"
+  },
+  {
+   "titleBn": "সাহায্য",
+   "titleEn": "Help",
+   "bodyBn": "সাধারণ প্রশ্নের উত্তর অ্যাপেই। নতুন content নিজে নিজে আসে।",
+   "bodyEn": "Common answers are in the app. New content arrives automatically."
+  },
+  {
+   "titleBn": "গোপনীয়তা",
+   "titleEn": "Privacy",
+   "bodyBn": "তথ্য এই ফোনেই থাকে। শুধু নতুন content ও আপডেট চেক ইন্টারনেটে হয়।",
+   "bodyEn": "Your data stays on this phone. Only content and update checks use the internet."
+  },
+  {
+   "titleBn": "শর্তাবলি",
+   "titleEn": "Terms",
+   "bodyBn": "নমুনা তালিকা উদাহরণ হিসেবে লেখা।",
+   "bodyEn": "Sample listings are examples only."
+  },
+  {
+   "titleBn": "পার্টনার হও",
+   "titleEn": "Partner",
+   "bodyBn": "নিজের ব্যবসা যোগ করো।",
+   "bodyEn": "Add your own business."
+  }
+ ]
+}
