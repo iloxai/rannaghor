@@ -224,3 +224,40 @@ footer a{display:block;color:#1a1a1a;text-decoration:none;padding:5px 0}footer a
 .skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:#F08630;color:#fff;padding:10px 14px;z-index:99}
 @media(max-width:760px){main{padding:18px 16px 36px}header{padding:10px 16px}nav#nav{top:69px;padding:0 8px}.htitle b{font-size:27px}.logo{width:48px;height:48px}.hero{padding:24px 20px}footer{padding:30px 16px 22px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Rannaghor final polish: big filled icons, footer, Bangladesh section */
+.ic svg{width:27px;height:27px}
+nav#nav a .ic svg{width:25px;height:25px}
+.mode .ic svg{width:46px;height:46px}
+.companygrid button .ic svg{width:38px;height:38px}
+h1 .ic svg{width:34px;height:34px}h2.sec .ic svg{width:31px;height:31px}
+.quickgrid .ic svg{width:40px;height:40px}
+.fav .ic svg{width:24px;height:24px}.meta .ic svg{width:19px;height:19px}
+.chip .ic svg{width:22px;height:22px}.chip{display:inline-flex;align-items:center;gap:6px}
+.btn .ic svg{width:26px;height:26px}
+.trustgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 18px}
+.trust{border:1.5px solid #d9d9d9;border-radius:8px;padding:16px;background:#fff}
+.trust .ic svg{width:40px;height:40px}.trust b{display:block;font-size:17px;margin:8px 0 3px}.trust span{color:#555;font-size:13.5px;line-height:1.45}
+.fbrand b{font-size:26px;color:#F08630}
+.fcol a{display:block;padding:5px 0;color:#1a1a1a;text-decoration:none;font-weight:600;font-size:14.5px}
+.fcol a:hover{color:#F08630}
+.fapk{display:inline-flex!important;align-items:center;gap:8px;margin-top:12px;background:#F08630;color:#fff!important;font-weight:800;padding:11px 14px!important;border-radius:8px}
+.fapk .ic svg{width:24px;height:24px}
+.fbottom{border-top:1.5px solid #d9d9d9;margin-top:26px;padding-top:16px}
+.bdsec{margin:34px 0 6px;border-top:3px solid #F08630;padding-top:22px}
+.bdsec h2{font-size:clamp(22px,3vw,32px);margin:0 0 8px;color:#1a1a1a}
+.bdsec h2 .ic svg{width:36px;height:36px}
+.bdsec>p{color:#333;font-size:16px;line-height:1.7;max-width:980px}
+.bdgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}
+.bdcard{border:1.5px solid #d9d9d9;border-radius:8px;padding:16px;background:#fff}
+.bdcard .ic svg{width:42px;height:42px}.bdcard b{display:block;font-size:16.5px;margin:8px 0 4px}.bdcard span{color:#555;font-size:13.5px;line-height:1.5}
+.divgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.divcard{border:1.5px solid #d9d9d9;border-left:5px solid #F08630;border-radius:8px;padding:12px 14px;background:#fff}
+.divcard b{display:block;color:#F08630;font-size:16px}.divcard span{color:#555;font-size:13px;line-height:1.5}
+.bizdetails p{margin:8px 0;line-height:1.6}
+body{-webkit-tap-highlight-color:transparent;text-size-adjust:100%}
+img,svg{max-width:100%}
+@media(max-width:900px){.trustgrid,.bdgrid,.divgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.mode .ic svg{width:40px;height:40px}nav#nav a .ic svg{width:23px;height:23px}}
+@media(max-width:480px){.trustgrid,.bdgrid,.divgrid{grid-template-columns:1fr 1fr;gap:9px}.trust,.bdcard{padding:13px}}
+.btn{margin:6px 8px 6px 0}.quickgrid{gap:16px}.quickgrid .btn{margin:0;width:100%}section{margin-top:28px}h2{margin-top:28px}
