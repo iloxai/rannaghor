@@ -334,3 +334,56 @@ footer{margin-top:36px;padding:34px 28px 24px}
 main .btn{margin-top:8px;margin-bottom:8px}
 .rowbtns .btn,.quickgrid .btn,.panel .btn{margin-top:0;margin-bottom:0}
 @media(max-width:560px){.rowbtns{grid-template-columns:1fr;gap:12px}}
+
+/* Big custom food illustration, no placeholder or small icons */
+.thumb{height:182px;padding:0;overflow:hidden;background:#fff}
+.thumb>svg.dishart{width:100%;height:100%;display:block}
+.bigthumb{height:330px;padding:0;overflow:hidden;background:#fff}
+.bigthumb>svg.dishart{width:100%;height:100%;display:block}
+.fav{width:44px;height:44px;top:10px;right:10px;z-index:3;background:#fff}
+.fav .ic svg{width:25px;height:25px}
+.ic svg{width:28px;height:28px}
+nav#nav a .ic svg{width:26px;height:26px}
+.meta{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+.meta .ic svg{width:21px;height:21px}
+.chip .ic svg{width:24px;height:24px}
+.btn .ic svg{width:26px;height:26px}
+.back .ic svg,.pageback .ic svg{width:24px;height:24px}
+.del .ic svg,.ptag button .ic svg{width:20px;height:20px}
+.tag .ic svg{width:18px;height:18px}
+.stepmark .ic svg,.item .ic svg{width:26px;height:26px}
+h1 .ic svg{width:36px;height:36px}
+h2.sec .ic svg{width:34px;height:34px}
+h3 .ic svg{width:28px;height:28px}
+@media(max-width:640px){.thumb{height:138px}.bigthumb{height:230px}.fav{width:42px;height:42px}}
+
+/* No page shake: stable layout between pages */
+html{scrollbar-gutter:stable;overflow-y:scroll;scroll-behavior:auto}
+*,*::before,*::after{animation:none!important;transition:none!important}
+body{font-synthesis:none;text-rendering:optimizeLegibility}
+header{height:83px;min-height:83px;max-height:83px;box-sizing:border-box;flex:none}
+.logo{width:58px;height:58px;flex:none}
+.logo svg{width:100%;height:100%;display:block}
+.htitle{white-space:nowrap;line-height:1.15}
+.langbtn{min-width:92px;min-height:46px;flex:none}
+nav#nav{height:57px;min-height:57px;max-height:57px;top:83px;box-sizing:border-box;overflow-y:hidden}
+nav#nav a{height:56px;min-height:56px;box-sizing:border-box}
+main{min-height:calc(100vh - 140px)}
+#app{min-height:60vh}
+img{max-width:100%;height:auto}
+.thumb{aspect-ratio:400/240}
+.bigthumb{aspect-ratio:400/240}
+.card .cbody b{min-height:42px}
+.card .meta{min-height:26px}
+@media(max-width:760px){
+ header{height:69px;min-height:69px;max-height:69px}
+ .logo{width:48px;height:48px}
+ nav#nav{top:69px;height:55px;min-height:55px;max-height:55px}
+ nav#nav a{height:54px;min-height:54px}
+ main{min-height:calc(100vh - 124px)}
+ .langbtn{min-width:82px}
+}
+.bigthumb{width:100%}
+.thumb{height:auto;min-height:0}
+@media(max-width:640px){.thumb{height:auto}.bigthumb{height:auto;min-height:0}}
+.bigthumb{max-width:780px;height:auto;margin-left:auto;margin-right:auto}
