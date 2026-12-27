@@ -1,0 +1,6 @@
+*.keystore
+*.apk
+*.idsig
+.env
+.env.*
+keystore-credentials.txt
