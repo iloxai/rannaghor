@@ -1,0 +1,14 @@
+{
+  "name": "Rannaghor",
+  "short_name": "Rannaghor",
+  "description": "Recipes, ingredients, catering, hotels, small shops and mess management for Bangladesh.",
+  "lang": "bn",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#f26522",
+  "icons": [
+    {"src": "logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+  ]
+}
