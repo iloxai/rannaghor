@@ -507,3 +507,15 @@ html{scrollbar-gutter:stable;scrollbar-width:auto;scrollbar-color:#4f83e3 #e8eef
 /* Footer district/app buttons: beat .fcol a block rule, auto height, centred */
 .fcol a.fdist,.fcol a.fapk{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:auto;min-height:0;padding:12px 20px;line-height:1.2;vertical-align:middle}
 .fcol a.fdist .ic,.fcol a.fapk .ic{display:inline-flex;align-items:center;justify-content:center;flex:none;line-height:0}
+
+/* Button rows: clear gap, centred, wrap on mobile */
+.fcol a.fdist{margin:14px 14px 14px 0}
+.fcol a.fapk{margin:14px 0}
+.rowbtns{gap:16px}
+main .btn{margin-right:14px}
+.rowbtns .btn,.quickgrid .btn{margin-right:0}
+@media(max-width:760px){
+ .fcol a.fdist,.fcol a.fapk{margin:8px 12px 8px 0;max-width:100%}
+ main .btn{margin-right:12px}
+ .rowbtns{gap:12px}
+}
