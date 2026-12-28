@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://www.mumi.com.bd/sitemap.xml
+Sitemap: https://www.rannaghor.bond/sitemap.xml

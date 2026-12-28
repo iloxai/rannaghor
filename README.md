@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.mumi.com.bd"><img alt="Live website" src="https://img.shields.io/badge/Live-www.mumi.com.bd-F08630"></a>
+  <a href="https://www.rannaghor.bond"><img alt="Live website" src="https://img.shields.io/badge/Live-www.rannaghor.bond-F08630"></a>
   <img alt="Recipes" src="https://img.shields.io/badge/Recipes-40-F08630">
   <img alt="Guides" src="https://img.shields.io/badge/Guides-60-F08630">
   <img alt="Districts" src="https://img.shields.io/badge/Districts-64-F08630">
@@ -18,11 +18,11 @@
 </p>
 
 <p align="center">
-  <a href="https://www.mumi.com.bd"><strong>Open the live website</strong></a> ·
-  <a href="https://www.mumi.com.bd/recipes">Recipes</a> ·
-  <a href="https://www.mumi.com.bd/districts">64 Districts</a> ·
-  <a href="https://www.mumi.com.bd/mess">Mess Manager</a> ·
-  <a href="https://www.mumi.com.bd/catering">Catering</a>
+  <a href="https://www.rannaghor.bond"><strong>Open the live website</strong></a> ·
+  <a href="https://www.rannaghor.bond/recipes">Recipes</a> ·
+  <a href="https://www.rannaghor.bond/districts">64 Districts</a> ·
+  <a href="https://www.rannaghor.bond/mess">Mess Manager</a> ·
+  <a href="https://www.rannaghor.bond/catering">Catering</a>
 </p>
 
 ---
@@ -53,7 +53,7 @@ The interface is fully bilingual, Bangla first with English alongside, using Not
 - Directory listings and catering prices shown today are **sample data, clearly labelled as sample** on the site. Real businesses are added through the directory, not invented.
 - No fake user counts, testimonials or statistics anywhere.
 - Data is saved in the visitor's own browser. Real account sync, rider tracking and a payment gateway are backend work on the roadmap, never faked in the interface.
-- Cookie consent with equal Accept and Reject, and a plain-language [Cookies Policy](https://www.mumi.com.bd/cookies).
+- Cookie consent with equal Accept and Reject, and a plain-language [Cookies Policy](https://www.rannaghor.bond/cookies).
 
 ## Android app and over-the-air content
 
@@ -87,7 +87,7 @@ sitemap.xml, robots.txt      SEO, hreflang bn/en/x-default
 Rannaghor.apk     native Android app build
 ```
 
-User data lives in browser `localStorage` under the key `rannaghor`. The site deploys to any static host; production runs on Vercel at [www.mumi.com.bd](https://www.mumi.com.bd).
+User data lives in browser `localStorage` under the key `rannaghor`. The site deploys to any static host; production runs on Vercel at [www.rannaghor.bond](https://www.rannaghor.bond), the primary domain. The older www.mumi.com.bd address is kept as an alias that redirects to the primary domain, while its content.json, version.json and Rannaghor.apk endpoints stay reachable so the installed Android app keeps receiving OTA updates.
 
 ## Run it locally
 
