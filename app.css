@@ -495,3 +495,11 @@ nav#nav a{gap:9px}
  .distbtn{width:100%;padding:14px 20px}
  .btn{padding:13px 20px}
 }
+
+/* blue-scrollbar: single native bar, full-height track, thumb moves with scroll */
+html{scrollbar-gutter:stable;scrollbar-width:auto;scrollbar-color:#4f83e3 #e8eef7}
+::-webkit-scrollbar{width:12px;height:12px}
+::-webkit-scrollbar-track{background:#e8eef7}
+::-webkit-scrollbar-thumb{background:#4f83e3;border-radius:8px;border:2px solid #e8eef7}
+::-webkit-scrollbar-thumb:hover{background:#3d6fc4}
+::-webkit-scrollbar-corner{background:#e8eef7}
