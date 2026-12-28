@@ -87,7 +87,7 @@ sitemap.xml, robots.txt      SEO, hreflang bn/en/x-default
 Rannaghor.apk     native Android app build
 ```
 
-User data lives in browser `localStorage` under the key `rannaghor`. The site deploys to any static host; production runs on Vercel at [www.rannaghor.bond](https://www.rannaghor.bond), the primary domain. The older www.mumi.com.bd address is kept as an alias that redirects to the primary domain, while its content.json, version.json and Rannaghor.apk endpoints stay reachable so the installed Android app keeps receiving OTA updates.
+User data lives in browser `localStorage` under the key `rannaghor`. The site deploys to any static host; production runs on Vercel at [www.rannaghor.bond](https://www.rannaghor.bond), the primary domain. Android app OTA endpoints (content.json, version.json, Rannaghor.apk) are served from the same primary domain.
 
 ## Run it locally
 

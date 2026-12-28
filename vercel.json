@@ -3,20 +3,13 @@
   "trailingSlash": false,
   "redirects": [
     {
-      "source": "/((?!content.json|version.json|Rannaghor.apk).*)",
-      "has": [{ "type": "host", "value": "www.mumi.com.bd" }],
-      "destination": "https://www.rannaghor.bond/$1",
-      "permanent": true
-    },
-    {
-      "source": "/((?!content.json|version.json|Rannaghor.apk).*)",
-      "has": [{ "type": "host", "value": "mumi.com.bd" }],
-      "destination": "https://www.rannaghor.bond/$1",
-      "permanent": true
-    },
-    {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "rannaghor.bond" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "rannaghor.bond"
+        }
+      ],
       "destination": "https://www.rannaghor.bond/:path*",
       "permanent": true
     }
