@@ -459,7 +459,7 @@ P.catering=P.catering||{guests:50,perPlate:350,advance:0,equip:{}};P.health=P.he
 function bn(){return S.lang==="bn"} function tx(a,b){return bn()?a:b}
 function val(id){const e=document.getElementById(id);return e?e.value.trim():""}
 function num(id){return parseFloat(val(id))||0}
-function printHTML(title,body){const w=window.open("","_blank");if(!w){toast(tx("প্রিন্ট উইন্ডো খোলা যায়নি","Print window blocked"));return}w.document.write(`<html><head><title>${esc(title)}</title><style>body{font-family:'Noto Sans Bengali',sans-serif;padding:28px;color:#1a1a1a}h1{color:#F08630}table{border-collapse:collapse;width:100%}td,th{border:1px solid #999;padding:8px}</style></head><body><h1>Rannaghor</h1><h2>${esc(title)}</h2>${body}<p>hello@zexibo.com</p></body></html>`);w.document.close();w.focus();w.print()}
+function printHTML(title,body){const w=window.open("","_blank");if(!w){toast(tx("প্রিন্ট উইন্ডো খোলা যায়নি","Print window blocked"));return}w.document.write(`<html><head><title>${esc(title)}</title><style>body{font-family:'Manrope','Noto Sans Bengali',sans-serif;padding:28px;color:#1a1a1a}h1{color:#F08630}table{border-collapse:collapse;width:100%}td,th{border:1px solid #999;padding:8px}</style></head><body><h1>Rannaghor</h1><h2>${esc(title)}</h2>${body}<p>hello@zexibo.com</p></body></html>`);w.document.close();w.focus();w.print()}
 function messProHTML(){
  const members=S.mess.members||[];const days=Array.from({length:31},(_,i)=>i+1);
  const totalGrid=members.reduce((a,m)=>a+days.reduce((x,d)=>x+(+(P.messGrid[m.name]||{})[d]||0),0),0);
