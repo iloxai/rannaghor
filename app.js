@@ -218,7 +218,7 @@ function render(){
  document.documentElement.lang=S.lang;
  document.getElementById("langbtn").textContent=S.lang==="bn"?"English":"বাংলা";
  const pages={platform:platformHTML,directory:directoryHTML,districts:()=>districtHTML(),mess:messHTML,diet:dietHTML,tracking:trackingHTML,addbiz:addBizHTML,home:homeHTML,recipe:()=>recipeHTML(view.recipe),cook:()=>cookHTML(view.recipe),bazar:bazarHTML,plan:planHTML,catering:cateringHTML,more:moreHTML,company:companyHTML};
- document.getElementById("app").innerHTML=pageBackHTML()+(window.PAGE&&window.PAGE.head?pageHeadHTML(window.PAGE.head):"")+(pages[view.page]||homeHTML)()+(view.page==="bazar"?planHTML():"")+(view.page==="mess"?messProHTML():"")+(view.page==="catering"?cateringProHTML():"")+bdSectionHTML()+footerHTML();
+ document.getElementById("app").innerHTML=pageBackHTML()+(window.PAGE&&window.PAGE.head?pageHeadHTML(window.PAGE.head):"")+(pages[view.page]||homeHTML)()+(view.page==="bazar"?planHTML():"")+(view.page==="mess"?messProHTML():"")+(view.page==="catering"?cateringProHTML():"")+toolTipsHTML(view.page)+bdSectionHTML()+footerHTML();
  const bn=S.lang==="bn";const nav=[["home","home",t().home],["home","recipe",t().recipes],["directory","directory",bn?"ডিরেক্টরি":"Directory"],["mess","mess",bn?"মেস":"Mess"],["catering","catering",t().catering],["bazar","bazar",t().bazar],["platform","platform",pt().platform],["more","company",bn?"কোম্পানি":"Company"]];
  document.getElementById("nav").innerHTML=navHTML();
 }
@@ -599,6 +599,33 @@ function cateringProHTML(){
  <p class="note">${tx("আনুমানিক হিসাব, রান্নার ধরন অনুযায়ী বদলাবে।","Estimate only, varies by menu.")}</p>
  <h3>${tx("সরঞ্জাম চেকলিস্ট","Equipment checklist")}</h3>
  ${equip.map(e=>`<label style="font-weight:600"><input type="checkbox" style="width:auto" ${c.equip[e[1]]?"checked":""} onchange="P.catering.equip['${e[1]}']=this.checked;save()"> ${bn()?e[0]:e[1]}</label>`).join("")}</div></div>`}
+function toolTipsHTML(kind){
+ if(kind==="catering"&&view.pkg!==null&&view.pkg!==undefined)return "";
+ const T={
+ bazar:{h:["বাজার চেকলিস্ট ও টিপস","Bazar checklist and tips"],items:[
+  ["যাওয়ার আগে ঘরে কী আছে দেখো, একই জিনিস দুবার কিনো না।","Check what is at home first, never buy the same thing twice."],
+  ["লিস্ট ধরে কেনো, শুকনো জিনিস আগে, মাছ মাংস ও শাক সবজি শেষে।","Buy by list: dry goods first, fish, meat and greens last."],
+  ["মৌসুমি জিনিস কেনো, দাম কম, স্বাদ ভালো, পুষ্টিও বেশি।","Buy seasonal: cheaper, tastier and more nutritious."],
+  ["ওজন ও মেয়াদের তারিখ দেখে নাও, প্যাকেট ফাটা থাকলে বদলে নাও।","Check weight and expiry date, swap any torn packet."],
+  ["সপ্তাহের বাজেট আগে ঠিক করো, রসিদ রেখে মেস বা পরিবারের হিসাবে তোলো।","Fix a weekly budget first and keep the receipt for mess or family accounts."],
+  ["মাছ মাংস কিনে দ্রুত ফ্রিজে রাখো, শাক ধুয়ে পানি ঝরিয়ে রাখলে বেশি দিন থাকে।","Refrigerate fish and meat fast; drain washed greens well so they last longer."]]},
+ mess:{h:["মেস চালানোর চেকলিস্ট","Mess running checklist"],items:[
+  ["মিল বন্ধের সময় আগেই ঠিক করো, যেমন আগের রাত ১০টা, সবার জন্য এক নিয়ম।","Fix a meal-off deadline, for example 10 pm the night before, one rule for everyone."],
+  ["অতিথি মিলের নিয়ম পরিষ্কার রাখো, কে খাওয়ালো তার মিলেই যোগ হবে।","Keep the guest meal rule clear: it counts on the host member."],
+  ["খালার বেতন, গ্যাস, পানি ও ভাড়ার অংশ বাজার খরচ থেকে আলাদা খাতে লিখো।","Record cook wages, gas, water and rent share apart from bazar cost."],
+  ["জমার শেষ তারিখ ঠিক করো, বাকি থাকলে মাস শেষের আগেই জানিয়ে দাও।","Set a deposit deadline and flag any due before month end."],
+  ["বাজারের রসিদের ছবি তুলে রাখো, হিসাব নিয়ে প্রশ্ন উঠলে দেখানো যাবে।","Photograph bazar receipts so any account question can be answered."],
+  ["মাস শেষে নির্দিষ্ট তারিখে বিল, বাকি ও ফেরত মিটিয়ে নতুন মাস শুরু করো।","Settle bill, due and refund on a fixed date, then start the new month clean."]]},
+ catering:{h:["ক্যাটারিং চেকলিস্ট ও টিপস","Catering checklist and tips"],items:[
+  ["অনুষ্ঠানের ২ দিন আগে অতিথি সংখ্যা আবার নিশ্চিত করো, শিশু আলাদা ধরো।","Reconfirm guest count 2 days before, counting children separately."],
+  ["অগ্রিম টাকার রসিদ নাও, বাকি কবে দিতে হবে লিখে রাখো।","Take a receipt for advance money and write down when the balance is due."],
+  ["মেনু চূড়ান্ত করার আগে অ্যালার্জি ও রোগীর খাবারের কথা জিজ্ঞেস করো।","Ask about allergies and patient food before finalising the menu."],
+  ["খাবার পৌঁছানোর সময়, ভেন্যুর ঠিকানা ও গাড়ি ঢোকার পথ আগেই দেখে নাও।","Check delivery time, venue address and vehicle access in advance."],
+  ["পানি, বরফ, টিস্যু ও বাড়তি প্লেট গ্লাসের কথা ভুলো না।","Do not forget water, ice, tissues and extra plates and glasses."],
+  ["বেঁচে যাওয়া খাবার প্যাক করে দেওয়ার ব্যবস্থা আগে থেকে ঠিক রাখো, অপচয় কমবে।","Arrange packing for leftover food in advance to waste less."]]}};
+ const d=T[kind];if(!d)return "";
+ return `<section class="tipbox"><div class="panel"><h3>${icon("check")}${tx(d.h[0],d.h[1])}</h3><ul class="prolist tiplist">${d.items.map(i=>`<li>${tx(i[0],i[1])}</li>`).join("")}</ul></div></section>`;
+}
 function patientProHTML(){
  const h=P.health,bmi=h.height&&h.weight?(h.weight/Math.pow(h.height/100,2)).toFixed(1):"-";
  return `<h2 class="sec">${icon("patient")}Patient Pro</h2><div class="progrid">

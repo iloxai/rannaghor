@@ -425,3 +425,48 @@ header{gap:14px}
 .distchips{gap:10px;margin:14px 0 18px}
 .distsearch{box-sizing:border-box}
 @media(max-width:760px){.distbtn{width:100%;justify-content:center;box-sizing:border-box}}
+
+/* SEO fallback, tool tips, box inner spacing (nothing touches edges, no blur) */
+.seo-fallback{max-width:980px;margin:0 auto;padding:28px 24px 32px;border:1.5px solid #d9d9d9;border-top:4px solid #F08630;border-radius:8px;background:#fff}
+.seo-fallback h1{font-size:clamp(26px,4vw,38px);line-height:1.3;margin:0 0 16px;color:#1a1a1a}
+.seo-fallback h1 span,.seo-fallback h2 span{color:#F08630}
+.seo-fallback h2{font-size:clamp(20px,2.6vw,26px);line-height:1.35;margin:26px 0 12px}
+.seo-fallback p{font-size:16px;line-height:1.75;color:#333;margin:0 0 14px}
+.seo-fallback ul{margin:0 0 16px;padding:0 0 0 22px;line-height:1.75;font-size:15.5px;color:#333}
+.seo-fallback li{margin-bottom:8px;padding-right:6px}
+.seo-fallback li:last-child{margin-bottom:0}
+.seo-links{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 16px;padding-bottom:4px}
+.seo-links a{display:inline-flex;align-items:center;min-height:44px;padding:9px 16px;border:1.5px solid #F08630;border-radius:999px;color:#F08630;font-weight:700;font-size:14.5px;text-decoration:none;background:#fff}
+.seo-links a:hover{background:#F08630;color:#fff}
+.seo-fallback p:last-child{margin-bottom:0;padding-bottom:2px}
+.tipbox{margin-top:22px}
+.tipbox .panel{padding-bottom:24px}
+.tiplist{margin:6px 0 2px;padding:0 0 0 22px;line-height:1.75}
+.tiplist li{margin-bottom:10px;padding-right:6px}
+.tiplist li:last-child{margin-bottom:2px}
+.panel,.procard,.trust,.bdcard,.divcard,.distcard,.kpi div,.faq,.cookstep,.empty{padding-bottom:24px}
+.card .cbody{padding:16px 16px 18px}
+.quickgrid a{padding:22px 22px 24px}
+.companygrid button{padding-bottom:24px}
+.mode{padding-bottom:20px}
+.hero{padding-bottom:34px}
+.panel>*:last-child,.procard>*:last-child,.trust>*:last-child,.bdcard>*:last-child,.divcard>*:last-child,.distcard>*:last-child,.kpi div>*:last-child,.faq>*:last-child,.quickgrid a>*:last-child,.companygrid button>*:last-child{margin-bottom:2px}
+.panel p,.procard p,.trust p,.bdcard p,.distcard p{margin-top:0;margin-bottom:12px;line-height:1.65}
+.panel h3,.procard h3{margin-bottom:12px}
+.panel .btn,.procard .btn{margin-bottom:10px}
+.panel input,.panel select,.panel textarea,.procard input,.procard select,.procard textarea{margin-bottom:14px}
+.prolist li{margin-bottom:9px;padding-right:6px;line-height:1.65}
+.prolist li:last-child{margin-bottom:2px}
+.item{padding:12px 4px}
+.item:last-child{padding-bottom:6px}
+.dayrow{padding:11px 2px}
+.dayrow:last-child{padding-bottom:6px}
+.fcol{padding-bottom:10px}
+.fcol a,.fcol button{padding-top:6px;padding-bottom:6px}
+.tablewrap{padding-bottom:2px}
+@media(max-width:760px){
+ .seo-fallback{padding:22px 18px 26px}
+ .panel,.procard,.trust,.bdcard,.divcard,.distcard,.kpi div,.faq,.cookstep,.empty{padding-bottom:20px}
+ .tipbox .panel{padding-bottom:20px}
+ .hero{padding-bottom:28px}
+}

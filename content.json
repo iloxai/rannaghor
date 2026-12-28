@@ -1,8 +1,8 @@
 {
- "contentVersion": 2,
+ "contentVersion": 3,
  "updatedAt": "2026-12-28",
- "announcementBn": "সব ৬৪ জেলার বিস্তারিত এসেছে, বিভাগ, পরিচিত খাবার, বাজার, মেস, হোটেল ও ক্যাটারিং তথ্যসহ।",
- "announcementEn": "All 64 districts in detail are here, with division, famous food, bazar, mess, hotel and catering notes.",
+ "announcementBn": "নতুন ১২টি রেসিপি ও ১৫টি গাইড এসেছে, এখন মোট ৪০টি রেসিপি ও ৬০টি গাইড, বাজার তালিকায় নতুন জিনিসও যোগ হয়েছে।",
+ "announcementEn": "12 new recipes and 15 new guides are here, now 40 recipes and 60 guides in total, with new items in the bazar list too.",
  "recipes": [
   {
    "nameBn": "ডিম ভাজি",
@@ -395,6 +395,174 @@
    "ingredientsEn": "Coconut water 2 cup, Banana 1 pc, Papaya 1 cup, Lemon 0.5 pc",
    "stepsBn": "1. ফল ছোট করে কাটো।\n2. ডাবের পানি আর লেবু মেশাও।\n3. ঠান্ডা পরিবেশন করো।",
    "stepsEn": "1. Cut fruit small.\n2. Mix coconut water and lemon.\n3. Serve cool."
+  },
+  {
+   "nameBn": "সরিষা ইলিশ",
+   "nameEn": "Shorshe Ilish",
+   "category": "regional",
+   "minutes": 30,
+   "servings": 4,
+   "kcal": 360,
+   "descBn": "সরিষা বাটা আর কাঁচা মরিচে ইলিশ, গরম ভাতের সঙ্গে সেরা।",
+   "descEn": "Hilsa in mustard paste with green chilli, best with hot rice.",
+   "ingredientsBn": "ইলিশ মাছ 4 টুকরো, সরিষা বাটা 3 টেবিল চামচ, কাঁচা মরিচ 4 টা, হলুদ গুঁড়া 0.5 চা চামচ, সরিষার তেল 3 টেবিল চামচ, লবণ 1 চা চামচ",
+   "ingredientsEn": "Hilsa fish 4 pc, Mustard paste 3 tbsp, Green chilli 4 pc, Turmeric 0.5 tsp, Mustard oil 3 tbsp, Salt 1 tsp",
+   "stepsBn": "1. মাছে লবণ আর হলুদ মাখিয়ে ১০ মিনিট রাখো।\n2. সরিষা বাটা অল্প পানিতে গুলে নাও।\n3. তেলে সরিষার মিশ্রণ আর কাঁচা মরিচ দিয়ে মাছ বসাও।\n4. ঢেকে কম আঁচে ১২ মিনিট রান্না করো, মাঝে একবার উল্টে দাও।\n5. উপরে কাঁচা সরিষার তেল ছড়িয়ে নামাও।",
+   "stepsEn": "1. Coat fish with salt and turmeric, rest 10 minutes.\n2. Mix mustard paste with a little water.\n3. Place fish in oil with mustard mix and green chillies.\n4. Cover and cook on low 12 minutes, turning once.\n5. Drizzle raw mustard oil and serve."
+  },
+  {
+   "nameBn": "বেগুন ভর্তা",
+   "nameEn": "Begun Bhorta",
+   "category": "veg",
+   "minutes": 20,
+   "servings": 3,
+   "kcal": 150,
+   "descBn": "পোড়া বেগুন, সরিষার তেল আর ধনেপাতার ঘ্রাণ।",
+   "descEn": "Roasted brinjal with mustard oil and coriander.",
+   "ingredientsBn": "বেগুন 2 টা, পেঁয়াজ কুচি 1 টা, কাঁচা মরিচ 2 টা, সরিষার তেল 1 টেবিল চামচ, ধনেপাতা 2 টেবিল চামচ, লবণ 0.5 চা চামচ",
+   "ingredientsEn": "Brinjal 2 pc, Onion chopped 1 pc, Green chilli 2 pc, Mustard oil 1 tbsp, Coriander 2 tbsp, Salt 0.5 tsp",
+   "stepsBn": "1. বেগুন চুলায় বা তাওয়ায় পুড়িয়ে নরম করো।\n2. খোসা ছাড়িয়ে ভেতরের অংশ বের করো।\n3. পেঁয়াজ, মরিচ, তেল আর লবণ দিয়ে মেখে নাও।\n4. ধনেপাতা ছড়িয়ে ভাতের সঙ্গে পরিবেশন করো।",
+   "stepsEn": "1. Roast brinjals until soft.\n2. Peel and scoop out the flesh.\n3. Mash with onion, chilli, oil and salt.\n4. Top with coriander and serve with rice."
+  },
+  {
+   "nameBn": "ছোলার ডাল",
+   "nameEn": "Cholar Dal",
+   "category": "curry",
+   "minutes": 40,
+   "servings": 4,
+   "kcal": 240,
+   "descBn": "নারকেল কুচি দিয়ে ছোলার ডাল, লুচি বা ভাত দুটোর সঙ্গেই চলে।",
+   "descEn": "Chickpea dal with coconut, good with luchi or rice.",
+   "ingredientsBn": "ছোলার ডাল 1.5 কাপ, নারকেল কুচি 0.5 কাপ, আদা বাটা 1 চা চামচ, হলুদ গুঁড়া 0.5 চা চামচ, শুকনো মরিচ 2 টা, ঘি 1 টেবিল চামচ, লবণ 1 চা চামচ",
+   "ingredientsEn": "Chickpea dal 1.5 cup, Coconut pieces 0.5 cup, Ginger paste 1 tsp, Turmeric 0.5 tsp, Dried chilli 2 pc, Ghee 1 tbsp, Salt 1 tsp",
+   "stepsBn": "1. ডাল ধুয়ে ১ ঘণ্টা ভিজিয়ে রাখো।\n2. হলুদ আর লবণ দিয়ে সেদ্ধ করো, দানা আস্ত রাখো।\n3. ঘিয়ে শুকনো মরিচ, আদা আর নারকেল ভেজে ফোড়ন দাও।\n4. ৫ মিনিট ফুটিয়ে নামাও।",
+   "stepsEn": "1. Wash dal and soak 1 hour.\n2. Boil with turmeric and salt, keep grains whole.\n3. Fry chilli, ginger and coconut in ghee, add as tempering.\n4. Simmer 5 minutes and serve."
+  },
+  {
+   "nameBn": "মুরগির রোস্ট",
+   "nameEn": "Chicken Roast",
+   "category": "curry",
+   "minutes": 55,
+   "servings": 4,
+   "kcal": 460,
+   "descBn": "দাওয়াতের টেবিলের পরিচিত মুরগির রোস্ট, ঘন মসলার ঝোল।",
+   "descEn": "The familiar dawah chicken roast in thick spiced gravy.",
+   "ingredientsBn": "মুরগি 4 টুকরো, টক দই 0.5 কাপ, পেঁয়াজ বাটা 0.5 কাপ, আদা বাটা 1 টেবিল চামচ, রসুন বাটা 1 টেবিল চামচ, গরম মসলা 1 চা চামচ, ঘি 2 টেবিল চামচ, তেল 3 টেবিল চামচ, লবণ 1.5 চা চামচ",
+   "ingredientsEn": "Chicken 4 pc, Yogurt 0.5 cup, Onion paste 0.5 cup, Ginger paste 1 tbsp, Garlic paste 1 tbsp, Garam masala 1 tsp, Ghee 2 tbsp, Oil 3 tbsp, Salt 1.5 tsp",
+   "stepsBn": "1. মুরগিতে দই, লবণ আর অর্ধেক মসলা মাখিয়ে ৩০ মিনিট রাখো।\n2. তেলে মুরগি হালকা ভেজে তুলে রাখো।\n3. একই তেলে পেঁয়াজ, আদা, রসুন কষাও।\n4. মুরগি দিয়ে ঢেকে কম আঁচে ২৫ মিনিট রান্না করো।\n5. ঘি আর গরম মসলা দিয়ে নামাও।",
+   "stepsEn": "1. Marinate chicken with yogurt, salt and half the spices for 30 minutes.\n2. Lightly fry chicken and set aside.\n3. Fry onion, ginger and garlic in the same oil.\n4. Return chicken, cover and cook on low 25 minutes.\n5. Finish with ghee and garam masala."
+  },
+  {
+   "nameBn": "গরুর কাচ্চি বিরিয়ানি",
+   "nameEn": "Beef Kacchi Biryani",
+   "category": "rice",
+   "minutes": 120,
+   "servings": 6,
+   "kcal": 720,
+   "descBn": "কাঁচা মাংস আর চাল স্তরে স্তরে দমে রান্না, বিয়েবাড়ির স্বাদ।",
+   "descEn": "Raw marinated beef and rice layered and steamed, wedding-style.",
+   "ingredientsBn": "গরুর মাংস 1000 গ্রাম, পোলাও চাল 4 কাপ, আলু 6 টা, টক দই 1 কাপ, পেঁয়াজ বেরেস্তা 1.5 কাপ, আদা বাটা 2 টেবিল চামচ, বিরিয়ানি মসলা 3 টেবিল চামচ, ঘি 4 টেবিল চামচ, লবণ 2.5 চা চামচ",
+   "ingredientsEn": "Beef 1000 g, Polao rice 4 cup, Potato 6 pc, Yogurt 1 cup, Fried onion 1.5 cup, Ginger paste 2 tbsp, Biryani masala 3 tbsp, Ghee 4 tbsp, Salt 2.5 tsp",
+   "stepsBn": "1. মাংস দই, আদা, বিরিয়ানি মসলা আর লবণে ২ ঘণ্টা ম্যারিনেট করো।\n2. আলু ভেজে তুলে রাখো, চাল অর্ধেক সেদ্ধ করে পানি ঝরাও।\n3. হাঁড়ির তলায় মাংস, তার উপর চাল, আলু আর বেরেস্তা স্তরে সাজাও।\n4. ঘি ছড়িয়ে ঢাকনা ভালো করে বন্ধ করে কম আঁচে ১ ঘণ্টা দম দাও।\n5. আঁচ বন্ধ করে ১৫ মিনিট রেখে তারপর খোলো।",
+   "stepsEn": "1. Marinate beef with yogurt, ginger, biryani masala and salt for 2 hours.\n2. Fry potatoes, half-cook rice and drain.\n3. Layer beef at the bottom, then rice, potato and fried onion.\n4. Add ghee, seal the lid and steam on low 1 hour.\n5. Rest 15 minutes before opening."
+  },
+  {
+   "nameBn": "চিংড়ির মালাইকারি",
+   "nameEn": "Chingri Malaikari",
+   "category": "curry",
+   "minutes": 35,
+   "servings": 4,
+   "kcal": 420,
+   "descBn": "নারকেলের দুধে চিংড়ি, হালকা মিষ্টি ঘন ঝোল।",
+   "descEn": "Prawns in coconut milk with a lightly sweet thick gravy.",
+   "ingredientsBn": "বড় চিংড়ি 500 গ্রাম, নারকেলের দুধ 1.5 কাপ, পেঁয়াজ বাটা 0.5 কাপ, আদা বাটা 1 চা চামচ, হলুদ গুঁড়া 0.5 চা চামচ, গরম মসলা 0.5 চা চামচ, ঘি 1 টেবিল চামচ, লবণ 1 চা চামচ",
+   "ingredientsEn": "Large prawn 500 g, Coconut milk 1.5 cup, Onion paste 0.5 cup, Ginger paste 1 tsp, Turmeric 0.5 tsp, Garam masala 0.5 tsp, Ghee 1 tbsp, Salt 1 tsp",
+   "stepsBn": "1. চিংড়ি পরিষ্কার করে লবণ-হলুদ মাখাও।\n2. ঘিয়ে চিংড়ি হালকা ভেজে তুলে রাখো।\n3. পেঁয়াজ আর আদা কষিয়ে নারকেলের দুধ দাও।\n4. ঝোল ফুটলে চিংড়ি দিয়ে ৬ মিনিট রান্না করো।\n5. গরম মসলা ছড়িয়ে নামাও।",
+   "stepsEn": "1. Clean prawns, coat with salt and turmeric.\n2. Lightly fry prawns in ghee and set aside.\n3. Fry onion and ginger, add coconut milk.\n4. When it boils, add prawns and cook 6 minutes.\n5. Finish with garam masala."
+  },
+  {
+   "nameBn": "শুঁটকি ভর্তা",
+   "nameEn": "Shutki Bhorta",
+   "category": "regional",
+   "minutes": 25,
+   "servings": 3,
+   "kcal": 210,
+   "descBn": "উপকূলীয় অঞ্চলের পরিচিত শুঁটকির ঝাঁঝালো ভর্তা।",
+   "descEn": "The pungent dried-fish bhorta known in coastal areas.",
+   "ingredientsBn": "শুঁটকি মাছ 150 গ্রাম, পেঁয়াজ কুচি 2 টা, রসুন কুচি 6 কোয়া, শুকনো মরিচ 4 টা, সরিষার তেল 2 টেবিল চামচ, লবণ 0.5 চা চামচ",
+   "ingredientsEn": "Dried fish 150 g, Onion chopped 2 pc, Garlic chopped 6 clove, Dried chilli 4 pc, Mustard oil 2 tbsp, Salt 0.5 tsp",
+   "stepsBn": "1. শুঁটকি গরম পানিতে ধুয়ে ছোট টুকরো করো।\n2. তেলে শুকনো মরিচ আর রসুন ভাজো।\n3. পেঁয়াজ দিয়ে নরম হলে শুঁটকি দিয়ে ভাজো।\n4. ঠান্ডা হলে হাতে বা ব্লেন্ডারে মোটা করে মেখে নাও।",
+   "stepsEn": "1. Wash dried fish in hot water and cut small.\n2. Fry dried chilli and garlic in oil.\n3. Add onion, then dried fish, and fry together.\n4. Cool slightly and mash coarsely by hand or blender."
+  },
+  {
+   "nameBn": "ফুচকা",
+   "nameEn": "Fuchka",
+   "category": "snack",
+   "minutes": 40,
+   "servings": 4,
+   "kcal": 350,
+   "descBn": "টক পানি আর আলুর পুর, বিকেলের আড্ডার প্রাণ।",
+   "descEn": "Tangy water and potato filling, the heart of afternoon adda.",
+   "ingredientsBn": "ফুচকার খোল 30 টা, আলু 3 টা, ছোলা সেদ্ধ 0.5 কাপ, তেঁতুল 3 টেবিল চামচ, কাঁচা মরিচ 3 টা, ধনেপাতা 3 টেবিল চামচ, লবণ 1 চা চামচ",
+   "ingredientsEn": "Fuchka shells 30 pc, Potato 3 pc, Boiled chickpea 0.5 cup, Tamarind 3 tbsp, Green chilli 3 pc, Coriander 3 tbsp, Salt 1 tsp",
+   "stepsBn": "1. আলু সেদ্ধ করে ছোলা, মরিচ, ধনেপাতা আর লবণে মাখাও।\n2. তেঁতুল পানিতে গুলে লবণ আর মরিচ দিয়ে টক পানি বানাও।\n3. খোলের মুখ ভেঙে পুর ভরো।\n4. টক পানিতে ডুবিয়ে সঙ্গে সঙ্গে খাও।",
+   "stepsEn": "1. Mash potato with chickpea, chilli, coriander and salt.\n2. Mix tamarind with water, salt and chilli for the tangy water.\n3. Crack each shell and fill it.\n4. Dip in tangy water and eat at once."
+  },
+  {
+   "nameBn": "ঝালমুড়ি",
+   "nameEn": "Jhalmuri",
+   "category": "snack",
+   "minutes": 10,
+   "servings": 2,
+   "kcal": 260,
+   "descBn": "সরিষার তেল আর মসলায় মাখানো মুড়ি, চায়ের দোকানের স্বাদ।",
+   "descEn": "Puffed rice tossed in mustard oil and spices, tea-stall style.",
+   "ingredientsBn": "মুড়ি 4 কাপ, পেঁয়াজ কুচি 1 টা, শসা কুচি 0.5 কাপ, টমেটো কুচি 0.5 কাপ, চানাচুর 0.5 কাপ, সরিষার তেল 1 টেবিল চামচ, কাঁচা মরিচ 2 টা, লবণ 0.5 চা চামচ",
+   "ingredientsEn": "Puffed rice 4 cup, Onion chopped 1 pc, Cucumber chopped 0.5 cup, Tomato chopped 0.5 cup, Chanachur 0.5 cup, Mustard oil 1 tbsp, Green chilli 2 pc, Salt 0.5 tsp",
+   "stepsBn": "1. মুড়ি ছাড়া সব উপকরণ বড় বাটিতে নাও।\n2. সরিষার তেল আর লবণ দিয়ে মাখাও।\n3. মুড়ি দিয়ে দ্রুত নেড়ে সঙ্গে সঙ্গে পরিবেশন করো, দেরি হলে নরম হয়ে যায়।",
+   "stepsEn": "1. Put everything except puffed rice in a large bowl.\n2. Mix with mustard oil and salt.\n3. Add puffed rice, toss quickly and serve at once before it softens."
+  },
+  {
+   "nameBn": "লুচি ও আলুর দম",
+   "nameEn": "Luchi and Aloo Dum",
+   "category": "breakfast",
+   "minutes": 35,
+   "servings": 4,
+   "kcal": 540,
+   "descBn": "ফুলকো লুচি আর মসলাদার আলুর দম, ছুটির দিনের নাশতা।",
+   "descEn": "Puffed luchi with spiced potato dum, a holiday breakfast.",
+   "ingredientsBn": "ময়দা 2 কাপ, আলু 500 গ্রাম, টমেটো 2 টা, আদা বাটা 1 চা চামচ, জিরা গুঁড়া 1 চা চামচ, গরম মসলা 0.5 চা চামচ, তেল 4 টেবিল চামচ, লবণ 1.5 চা চামচ",
+   "ingredientsEn": "Refined flour 2 cup, Potato 500 g, Tomato 2 pc, Ginger paste 1 tsp, Cumin powder 1 tsp, Garam masala 0.5 tsp, Oil 4 tbsp, Salt 1.5 tsp",
+   "stepsBn": "1. ময়দা, লবণ, অল্প তেল আর পানি দিয়ে শক্ত খামির বানিয়ে ২০ মিনিট রাখো।\n2. আলু সেদ্ধ করে টমেটো আর মসলায় কষিয়ে দম বানাও।\n3. ছোট লেচি বেলে গরম তেলে ফুলিয়ে ভাজো।\n4. গরম লুচির সঙ্গে আলুর দম পরিবেশন করো।",
+   "stepsEn": "1. Make a firm dough with flour, salt, a little oil and water, rest 20 minutes.\n2. Cook boiled potato with tomato and spices for the dum.\n3. Roll small discs and fry in hot oil until puffed.\n4. Serve hot luchi with aloo dum."
+  },
+  {
+   "nameBn": "দুধ সেমাই",
+   "nameEn": "Dudh Semai",
+   "category": "sweet",
+   "minutes": 25,
+   "servings": 4,
+   "kcal": 320,
+   "descBn": "ঈদের সকালের পরিচিত দুধ সেমাই, ঘি আর বাদামে।",
+   "descEn": "The familiar Eid-morning milk vermicelli with ghee and nuts.",
+   "ingredientsBn": "সেমাই 200 গ্রাম, দুধ 1 লিটার, চিনি 0.5 কাপ, ঘি 2 টেবিল চামচ, এলাচ 3 টা, কিসমিস 2 টেবিল চামচ, বাদাম কুচি 2 টেবিল চামচ",
+   "ingredientsEn": "Vermicelli 200 g, Milk 1 litre, Sugar 0.5 cup, Ghee 2 tbsp, Cardamom 3 pc, Raisins 2 tbsp, Chopped nuts 2 tbsp",
+   "stepsBn": "1. ঘিয়ে সেমাই হালকা বাদামি করে ভাজো।\n2. দুধ আর এলাচ দিয়ে ফুটিয়ে সেমাই দাও।\n3. নরম হলে চিনি মেশাও, বেশি ঘন কোরো না।\n4. কিসমিস আর বাদাম ছড়িয়ে পরিবেশন করো।",
+   "stepsEn": "1. Fry vermicelli in ghee until lightly golden.\n2. Boil milk with cardamom and add vermicelli.\n3. Add sugar when soft, keep it pourable.\n4. Top with raisins and nuts."
+  },
+  {
+   "nameBn": "মাছের মাথা দিয়ে ডাল",
+   "nameEn": "Dal with Fish Head",
+   "category": "curry",
+   "minutes": 40,
+   "servings": 4,
+   "kcal": 280,
+   "descBn": "বড় মাছের মাথা আর মুগ ডাল, ঘরোয়া দাওয়াতের পদ।",
+   "descEn": "Moong dal cooked with a large fish head, a homestyle dawah dish.",
+   "ingredientsBn": "মাছের মাথা 1 টা, মুগ ডাল 1 কাপ, পেঁয়াজ 2 টা, আদা বাটা 1 চা চামচ, হলুদ গুঁড়া 1 চা চামচ, জিরা গুঁড়া 1 চা চামচ, তেল 3 টেবিল চামচ, লবণ 1.5 চা চামচ",
+   "ingredientsEn": "Fish head 1 pc, Moong dal 1 cup, Onion 2 pc, Ginger paste 1 tsp, Turmeric 1 tsp, Cumin powder 1 tsp, Oil 3 tbsp, Salt 1.5 tsp",
+   "stepsBn": "1. মাছের মাথা লবণ-হলুদ মাখিয়ে ভেজে টুকরো করো।\n2. মুগ ডাল হালকা ভেজে ধুয়ে সেদ্ধ বসাও।\n3. তেলে পেঁয়াজ, আদা আর মসলা কষিয়ে ডালে দাও।\n4. মাছের মাথা দিয়ে ১০ মিনিট ফুটিয়ে নামাও।",
+   "stepsEn": "1. Coat fish head with salt and turmeric, fry and break into pieces.\n2. Lightly toast moong dal, wash and boil.\n3. Fry onion, ginger and spices, add to dal.\n4. Add fish head, simmer 10 minutes and serve."
   }
  ],
  "guides": [
@@ -712,6 +880,111 @@
    "titleEn": "Logo use?",
    "bodyBn": "সংবাদ বা পরিচিতির জন্য আগে ইমেইলে অনুমতি নাও।",
    "bodyEn": "Ask by email before news or identity use."
+  },
+  {
+   "page": "home",
+   "titleBn": "আজকের মেনু সাজানো",
+   "titleEn": "Planning today's menu",
+   "bodyBn": "ঘরে কী আছে আগে দেখো, তারপর একটা প্রধান পদ আর একটা হালকা পদ বাছো।",
+   "bodyEn": "See what is at home first, then pick one main dish and one light dish."
+  },
+  {
+   "page": "home",
+   "titleBn": "অতিথি এলে হঠাৎ",
+   "titleEn": "When guests arrive suddenly",
+   "bodyBn": "ডিম, ডাল আর আলু ঘরে থাকলে হঠাৎ অতিথিতেও খাবার সামলানো যায়।",
+   "bodyEn": "Egg, dal and potato at home can cover sudden guests."
+  },
+  {
+   "page": "recipes",
+   "titleBn": "মাছ টাটকা চেনা",
+   "titleEn": "Spotting fresh fish",
+   "bodyBn": "চোখ পরিষ্কার, ফুলকা লাল আর গায়ে চাপ দিলে দাগ না বসলে মাছ টাটকা।",
+   "bodyEn": "Clear eyes, red gills and flesh that springs back mean fresh fish."
+  },
+  {
+   "page": "recipes",
+   "titleBn": "ভাত ঝরঝরে রাখা",
+   "titleEn": "Keeping rice fluffy",
+   "bodyBn": "চাল ধুয়ে পানি মেপে দাও, রান্নার পর ঢাকনা খুলে হালকা নেড়ে দাও।",
+   "bodyEn": "Measure water after washing rice, and fluff gently after cooking."
+  },
+  {
+   "page": "directory",
+   "titleBn": "রিভিউ পড়ার নিয়ম",
+   "titleEn": "Reading reviews",
+   "bodyBn": "একটা রিভিউয়ে সিদ্ধান্ত নিও না, পরিষ্কার-পরিচ্ছন্নতা আর দাম নিয়ে মন্তব্য দেখো।",
+   "bodyEn": "Do not decide on one review, look at comments on cleanliness and price."
+  },
+  {
+   "page": "directory",
+   "titleBn": "বুকিংয়ের আগে যাচাই",
+   "titleEn": "Verify before booking",
+   "bodyBn": "অনুষ্ঠানের তারিখ, অতিথি সংখ্যা আর মেনু লিখিতভাবে নিশ্চিত করো।",
+   "bodyEn": "Confirm event date, guest count and menu in writing."
+  },
+  {
+   "page": "mess",
+   "titleBn": "নতুন সদস্য এলে",
+   "titleEn": "When a new member joins",
+   "bodyBn": "আসার তারিখ থেকে মিল গোনো, জমার পরিমাণ সবার সামনে লিখে রাখো।",
+   "bodyEn": "Count meals from the joining date and record the deposit openly."
+  },
+  {
+   "page": "mess",
+   "titleBn": "রান্নার খালা বদল",
+   "titleEn": "Changing the cook",
+   "bodyBn": "নতুন খালাকে মেনু, সময় আর বেতনের দিন প্রথমেই পরিষ্কার করে বলো।",
+   "bodyEn": "Tell a new cook the menu, timing and payday clearly at the start."
+  },
+  {
+   "page": "catering",
+   "titleBn": "খাবার গরম রাখা",
+   "titleEn": "Keeping food hot",
+   "bodyBn": "পরিবেশনের আগে পর্যন্ত ঢেকে রাখো, বারবার গরম করলে স্বাদ নষ্ট হয়।",
+   "bodyEn": "Keep food covered until serving, repeated reheating spoils taste."
+  },
+  {
+   "page": "catering",
+   "titleBn": "বেঁচে যাওয়া খাবার",
+   "titleEn": "Leftover food",
+   "bodyBn": "অতিরিক্ত খাবার পরিষ্কার পাত্রে ভাগ করে দাও, ফেলে দেওয়ার বদলে বিলিয়ে দাও।",
+   "bodyEn": "Pack extra food in clean containers and share it instead of wasting."
+  },
+  {
+   "page": "bazar",
+   "titleBn": "ওজন যাচাই",
+   "titleEn": "Checking weight",
+   "bodyBn": "কেনার সময় দাঁড়িপাল্লা বা ডিজিটাল মাপের দিকে চোখ রাখো।",
+   "bodyEn": "Watch the scale while buying."
+  },
+  {
+   "page": "bazar",
+   "titleBn": "শুকনো বাজার সংরক্ষণ",
+   "titleEn": "Storing dry goods",
+   "bodyBn": "চাল ডাল বায়ুরোধী পাত্রে রাখো, ভেজা হাতে তুলো না।",
+   "bodyEn": "Keep rice and dal in airtight containers, never scoop with wet hands."
+  },
+  {
+   "page": "platform",
+   "titleBn": "ছাত্রদের জন্য",
+   "titleEn": "For students",
+   "bodyBn": "মেসের হিসাব, কম খরচের রেসিপি আর বাজার লিস্ট একসঙ্গে পাবে।",
+   "bodyEn": "Mess accounts, low-cost recipes and bazar list together."
+  },
+  {
+   "page": "pro",
+   "titleBn": "রিপোর্ট প্রিন্ট",
+   "titleEn": "Printing reports",
+   "bodyBn": "মাস শেষে রিপোর্ট প্রিন্ট করে সব সদস্যকে দেখালে হিসাব পরিষ্কার থাকে।",
+   "bodyEn": "Print the month-end report for all members to keep accounts clear."
+  },
+  {
+   "page": "company",
+   "titleBn": "ভুল তথ্য জানানো",
+   "titleEn": "Reporting wrong information",
+   "bodyBn": "কোনো তথ্য ভুল দেখলে যোগাযোগ পেজে জানাও, যাচাই করে ঠিক করা হবে।",
+   "bodyEn": "If you see wrong information, report it on the contact page for verification."
   }
  ],
  "bazarItems": [
@@ -732,7 +1005,19 @@
   "আটা",
   "চিনি",
   "দুধ",
-  "চা পাতা"
+  "চা পাতা",
+  "সরিষার তেল",
+  "জিরা",
+  "ধনেপাতা",
+  "টমেটো",
+  "লেবু",
+  "কাঁচা মরিচ",
+  "শুকনো মরিচ",
+  "গরম মসলা",
+  "ঘি",
+  "বেসন",
+  "নারকেল",
+  "গুড়"
  ],
  "diet": [
   {
@@ -758,6 +1043,18 @@
    "titleEn": "Heart",
    "bodyBn": "তেল, লবণ ও লাল মাংস কমাও।",
    "bodyEn": "Reduce oil, salt and red meat."
+  },
+  {
+   "titleBn": "উচ্চ রক্তচাপ",
+   "titleEn": "High Blood Pressure",
+   "bodyBn": "লবণ ও প্রক্রিয়াজাত খাবার কমাও, ডাক্তারের পরামর্শ মানো।",
+   "bodyEn": "Reduce salt and processed food, follow doctor advice."
+  },
+  {
+   "titleBn": "রক্তশূন্যতা",
+   "titleEn": "Anaemia",
+   "bodyBn": "কলিজা, ডিম, শাক ও ডাল রাখো, ডাক্তারের পরীক্ষা করাও।",
+   "bodyEn": "Include liver, egg, greens and dal, and get checked by a doctor."
   }
  ],
  "company": [
