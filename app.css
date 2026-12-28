@@ -503,3 +503,7 @@ html{scrollbar-gutter:stable;scrollbar-width:auto;scrollbar-color:#4f83e3 #e8eef
 ::-webkit-scrollbar-thumb{background:#4f83e3;border-radius:8px;border:2px solid #e8eef7}
 ::-webkit-scrollbar-thumb:hover{background:#3d6fc4}
 ::-webkit-scrollbar-corner{background:#e8eef7}
+
+/* Footer district/app buttons: beat .fcol a block rule, auto height, centred */
+.fcol a.fdist,.fcol a.fapk{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:auto;min-height:0;padding:12px 20px;line-height:1.2;vertical-align:middle}
+.fcol a.fdist .ic,.fcol a.fapk .ic{display:inline-flex;align-items:center;justify-content:center;flex:none;line-height:0}
