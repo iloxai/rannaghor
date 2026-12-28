@@ -3,6 +3,7 @@
   <url><loc>https://www.mumi.com.bd/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://www.mumi.com.bd/recipes</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.mumi.com.bd/directory</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.mumi.com.bd/districts</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.mumi.com.bd/mess</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.mumi.com.bd/catering</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.mumi.com.bd/bazar</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>

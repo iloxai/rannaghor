@@ -17,3 +17,6 @@ Static website with dynamic in-browser features. Open `index.html` or deploy the
 - legal@zexibo.com
 
 Copyright 2026 Rannaghor. All rights reserved.
+
+## Pages
+index, recipes, directory, districts, mess, catering, bazar, platform, pro, company, about, contact, help, privacy, terms, partner. Shared app.css and app.js, data in browser localStorage key rannaghor.
