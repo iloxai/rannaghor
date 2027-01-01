@@ -1,0 +1,5 @@
+Contact: mailto:hello@zexibo.com
+Contact: mailto:legal@zexibo.com
+Expires: 2028-01-01T00:00:00.000Z
+Preferred-Languages: bn, en
+Canonical: https://www.rannaghor.bond/.well-known/security.txt

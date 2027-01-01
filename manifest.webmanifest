@@ -3,12 +3,24 @@
   "short_name": "Rannaghor",
   "description": "Recipes, ingredients, catering, hotels, small shops and mess management for Bangladesh.",
   "lang": "bn",
-  "start_url": ".",
-  "scope": ".",
+  "start_url": "/",
+  "scope": "/",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#f26522",
+  "theme_color": "#F08630",
   "icons": [
-    {"src": "logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
-  ]
+    {
+      "src": "logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "id": "/",
+  "categories": [
+    "food",
+    "lifestyle",
+    "utilities"
+  ],
+  "dir": "ltr"
 }

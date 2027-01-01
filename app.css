@@ -530,3 +530,19 @@ body{overflow-x:clip}
  ::-webkit-scrollbar{width:0;height:0}
  html{scrollbar-width:none}
 }
+
+/* Anti-shake fix 2027-01-01 b: phone static header/nav, no sticky repaint jitter */
+html{overflow-x:visible;overflow-anchor:none}
+body{overflow-x:clip;overflow-anchor:none}
+header,nav#nav{transform:none;backface-visibility:visible}
+.card,.thumb,.bigthumb{contain:layout paint}
+.rg-consent{box-shadow:none!important}
+@media(max-width:760px){
+ header{position:static}
+ nav#nav{position:static;top:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:auto}
+ .chips,.protabs{overscroll-behavior-x:contain}
+}
+
+/* SEO/a11y 2027-01-01: link contrast, reduced motion (no blur) */
+a{color:#A34A08}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
