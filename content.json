@@ -1,8 +1,8 @@
 {
- "contentVersion": 3,
- "updatedAt": "2026-12-28",
- "announcementBn": "নতুন ১২টি রেসিপি ও ১৫টি গাইড এসেছে, এখন মোট ৪০টি রেসিপি ও ৬০টি গাইড, বাজার তালিকায় নতুন জিনিসও যোগ হয়েছে।",
- "announcementEn": "12 new recipes and 15 new guides are here, now 40 recipes and 60 guides in total, with new items in the bazar list too.",
+ "contentVersion": 4,
+ "updatedAt": "2027-01-01",
+ "announcementBn": "নতুন আপডেট এসেছে, এখন 52টি রেসিপি, 75টি গাইড ও 40টি বাজার আইটেম।",
+ "announcementEn": "New update is here, now 52 recipes, 75 guides and 40 bazar items.",
  "recipes": [
   {
    "nameBn": "ডিম ভাজি",
@@ -563,6 +563,174 @@
    "ingredientsEn": "Fish head 1 pc, Moong dal 1 cup, Onion 2 pc, Ginger paste 1 tsp, Turmeric 1 tsp, Cumin powder 1 tsp, Oil 3 tbsp, Salt 1.5 tsp",
    "stepsBn": "1. মাছের মাথা লবণ-হলুদ মাখিয়ে ভেজে টুকরো করো।\n2. মুগ ডাল হালকা ভেজে ধুয়ে সেদ্ধ বসাও।\n3. তেলে পেঁয়াজ, আদা আর মসলা কষিয়ে ডালে দাও।\n4. মাছের মাথা দিয়ে ১০ মিনিট ফুটিয়ে নামাও।",
    "stepsEn": "1. Coat fish head with salt and turmeric, fry and break into pieces.\n2. Lightly toast moong dal, wash and boil.\n3. Fry onion, ginger and spices, add to dal.\n4. Add fish head, simmer 10 minutes and serve."
+  },
+  {
+   "nameBn": "টমেটো ডিমের ঝোল",
+   "nameEn": "Tomato Egg Curry",
+   "category": "curry",
+   "minutes": 20,
+   "servings": 2,
+   "kcal": 260,
+   "descBn": "টক টমেটো আর ডিমের সহজ ঝোল, ভাতের সঙ্গে জমে।",
+   "descEn": "Simple tangy tomato and egg curry for rice.",
+   "ingredientsBn": "ডিম 4 টা, টমেটো 3 টা, পেঁয়াজ 1 টা, হলুদ 0.5 চা চামচ, মরিচ গুঁড়া 0.5 চা চামচ, তেল 2 টেবিল চামচ, লবণ 1 চা চামচ",
+   "ingredientsEn": "Egg 4 pc, Tomato 3 pc, Onion 1 pc, Turmeric 0.5 tsp, Chilli powder 0.5 tsp, Oil 2 tbsp, Salt 1 tsp",
+   "stepsBn": "1. ডিম সেদ্ধ করে খোসা ছাড়াও।\n2. তেলে পেঁয়াজ ভেজে টমেটো ও মসলা দাও।\n3. টমেটো গলে গেলে পানি ও ডিম দাও।\n4. ৫ মিনিট ফুটিয়ে নামাও।",
+   "stepsEn": "1. Boil and peel the eggs.\n2. Fry onion, add tomato and spices.\n3. When tomato softens, add water and eggs.\n4. Simmer 5 minutes and serve."
+  },
+  {
+   "nameBn": "কুমড়া ভাজি",
+   "nameEn": "Pumpkin Fry",
+   "category": "veg",
+   "minutes": 15,
+   "servings": 2,
+   "kcal": 150,
+   "descBn": "মিষ্টি কুমড়া, কালোজিরা আর কাঁচা মরিচের হালকা ভাজি।",
+   "descEn": "Light pumpkin fry with nigella and green chilli.",
+   "ingredientsBn": "কুমড়া 500 গ্রাম, পেঁয়াজ 1 টা, কাঁচা মরিচ 2 টা, কালোজিরা 0.5 চা চামচ, হলুদ 0.25 চা চামচ, তেল 1 টেবিল চামচ, লবণ 0.5 চা চামচ",
+   "ingredientsEn": "Pumpkin 500 g, Onion 1 pc, Green chilli 2 pc, Nigella 0.5 tsp, Turmeric 0.25 tsp, Oil 1 tbsp, Salt 0.5 tsp",
+   "stepsBn": "1. কুমড়া পাতলা করে কাটো।\n2. তেলে কালোজিরা ও পেঁয়াজ ভাজো।\n3. কুমড়া, হলুদ, লবণ দিয়ে ঢেকে রাখো।\n4. নরম হলে মরিচ দিয়ে নামাও।",
+   "stepsEn": "1. Slice pumpkin thinly.\n2. Fry nigella and onion in oil.\n3. Add pumpkin, turmeric and salt, cover.\n4. Add chilli when soft and serve."
+  },
+  {
+   "nameBn": "লাউ ডাল",
+   "nameEn": "Bottle Gourd Dal",
+   "category": "healthy",
+   "minutes": 30,
+   "servings": 3,
+   "kcal": 180,
+   "descBn": "হালকা লাউ আর মুগ ডাল, রোগী ও পরিবারের জন্য ভালো।",
+   "descEn": "Light bottle gourd with moong dal for patients and family.",
+   "ingredientsBn": "লাউ 500 গ্রাম, মুগ ডাল 0.5 কাপ, আদা 1 চা চামচ, হলুদ 0.5 চা চামচ, তেজপাতা 1 টা, তেল 1 টেবিল চামচ, লবণ 1 চা চামচ",
+   "ingredientsEn": "Bottle gourd 500 g, Moong dal 0.5 cup, Ginger 1 tsp, Turmeric 0.5 tsp, Bay leaf 1 pc, Oil 1 tbsp, Salt 1 tsp",
+   "stepsBn": "1. ডাল ধুয়ে হালকা ভেজে পানি দাও।\n2. লাউ, আদা, হলুদ দিয়ে সেদ্ধ করো।\n3. লবণ দিয়ে ঘুঁটে নাও।\n4. তেজপাতার ফোড়ন দিয়ে নামাও।",
+   "stepsEn": "1. Wash dal, lightly toast and add water.\n2. Cook with gourd, ginger and turmeric.\n3. Add salt and whisk.\n4. Temper with bay leaf and serve."
+  },
+  {
+   "nameBn": "ডিম ফ্রাইড রাইস",
+   "nameEn": "Egg Fried Rice",
+   "category": "rice",
+   "minutes": 20,
+   "servings": 2,
+   "kcal": 450,
+   "descBn": "বেঁচে যাওয়া ভাত দিয়ে ঝটপট ডিম ফ্রাইড রাইস।",
+   "descEn": "Quick egg fried rice from leftover rice.",
+   "ingredientsBn": "রান্না ভাত 3 কাপ, ডিম 2 টা, গাজর কুচি 0.5 কাপ, পেঁয়াজ পাতা 2 টেবিল চামচ, সয়া সস 1 টেবিল চামচ, তেল 2 টেবিল চামচ, লবণ 0.5 চা চামচ",
+   "ingredientsEn": "Cooked rice 3 cup, Egg 2 pc, Carrot chopped 0.5 cup, Spring onion 2 tbsp, Soy sauce 1 tbsp, Oil 2 tbsp, Salt 0.5 tsp",
+   "stepsBn": "1. তেলে ডিম ঝুরি করে তুলে রাখো।\n2. গাজর ভেজে ভাত দাও।\n3. সয়া সস, লবণ ও ডিম মেশাও।\n4. পেঁয়াজ পাতা দিয়ে নামাও।",
+   "stepsEn": "1. Scramble eggs and set aside.\n2. Fry carrot and add rice.\n3. Mix soy sauce, salt and egg.\n4. Finish with spring onion."
+  },
+  {
+   "nameBn": "সবজি নুডলস",
+   "nameEn": "Vegetable Noodles",
+   "category": "quick",
+   "minutes": 15,
+   "servings": 2,
+   "kcal": 380,
+   "descBn": "ঘরের সবজি দিয়ে ছাত্রদের ঝটপট নুডলস।",
+   "descEn": "Quick student noodles with home vegetables.",
+   "ingredientsBn": "নুডলস 2 প্যাকেট, গাজর 1 টা, বাঁধাকপি 1 কাপ, ডিম 1 টা, রসুন 3 কোয়া, সয়া সস 1 টেবিল চামচ, তেল 1 টেবিল চামচ",
+   "ingredientsEn": "Noodles 2 pack, Carrot 1 pc, Cabbage 1 cup, Egg 1 pc, Garlic 3 clove, Soy sauce 1 tbsp, Oil 1 tbsp",
+   "stepsBn": "1. নুডলস সেদ্ধ করে পানি ঝরাও।\n2. তেলে রসুন, ডিম ও সবজি ভাজো।\n3. নুডলস ও সয়া সস মেশাও।\n4. গরম গরম খাও।",
+   "stepsEn": "1. Boil noodles and drain.\n2. Fry garlic, egg and vegetables.\n3. Toss noodles with soy sauce.\n4. Serve hot."
+  },
+  {
+   "nameBn": "ফুলকপি ভাজি",
+   "nameEn": "Cauliflower Fry",
+   "category": "veg",
+   "minutes": 20,
+   "servings": 3,
+   "kcal": 170,
+   "descBn": "শীতের ফুলকপি আলু দিয়ে সহজ ভাজি।",
+   "descEn": "Simple winter cauliflower fry with potato.",
+   "ingredientsBn": "ফুলকপি 1 টা, আলু 2 টা, পেঁয়াজ 1 টা, হলুদ 0.5 চা চামচ, জিরা 0.5 চা চামচ, তেল 2 টেবিল চামচ, লবণ 1 চা চামচ",
+   "ingredientsEn": "Cauliflower 1 pc, Potato 2 pc, Onion 1 pc, Turmeric 0.5 tsp, Cumin 0.5 tsp, Oil 2 tbsp, Salt 1 tsp",
+   "stepsBn": "1. ফুলকপি ও আলু কেটে ধোও।\n2. তেলে পেঁয়াজ ও জিরা ভাজো।\n3. সবজি, হলুদ, লবণ দিয়ে ঢেকে রান্না করো।\n4. হালকা ভাজা হলে নামাও।",
+   "stepsEn": "1. Cut and wash cauliflower and potato.\n2. Fry onion and cumin.\n3. Cook vegetables with turmeric and salt, covered.\n4. Serve when lightly fried."
+  },
+  {
+   "nameBn": "ঢেঁড়স ভাজি",
+   "nameEn": "Okra Fry",
+   "category": "veg",
+   "minutes": 15,
+   "servings": 2,
+   "kcal": 140,
+   "descBn": "ঢেঁড়স পেঁয়াজ দিয়ে ঝটপট ভাজি।",
+   "descEn": "Quick okra fry with onion.",
+   "ingredientsBn": "ঢেঁড়স 400 গ্রাম, পেঁয়াজ 2 টা, কাঁচা মরিচ 2 টা, হলুদ 0.25 চা চামচ, তেল 1.5 টেবিল চামচ, লবণ 0.5 চা চামচ",
+   "ingredientsEn": "Okra 400 g, Onion 2 pc, Green chilli 2 pc, Turmeric 0.25 tsp, Oil 1.5 tbsp, Salt 0.5 tsp",
+   "stepsBn": "1. ঢেঁড়স ধুয়ে শুকিয়ে কাটো।\n2. গরম তেলে পেঁয়াজ ভাজো।\n3. ঢেঁড়স, হলুদ, লবণ দিয়ে বেশি আঁচে ভাজো।\n4. মরিচ দিয়ে নামাও।",
+   "stepsEn": "1. Wash, dry and cut okra.\n2. Fry onion in hot oil.\n3. Fry okra with turmeric and salt on high heat.\n4. Add chilli and serve."
+  },
+  {
+   "nameBn": "কাঁচা কাঁঠালের তরকারি",
+   "nameEn": "Raw Jackfruit Curry",
+   "category": "regional",
+   "minutes": 45,
+   "servings": 4,
+   "kcal": 320,
+   "descBn": "মসলা দিয়ে কাঁচা কাঁঠাল, মাংসের মতো স্বাদ।",
+   "descEn": "Spiced raw jackfruit with a meaty texture.",
+   "ingredientsBn": "কাঁচা কাঁঠাল 1 কেজি, আলু 2 টা, পেঁয়াজ 2 টা, আদা রসুন বাটা 1 টেবিল চামচ, হলুদ 1 চা চামচ, মরিচ গুঁড়া 1 চা চামচ, গরম মসলা 0.5 চা চামচ, তেল 3 টেবিল চামচ, লবণ 1.5 চা চামচ",
+   "ingredientsEn": "Raw jackfruit 1 kg, Potato 2 pc, Onion 2 pc, Ginger garlic paste 1 tbsp, Turmeric 1 tsp, Chilli powder 1 tsp, Garam masala 0.5 tsp, Oil 3 tbsp, Salt 1.5 tsp",
+   "stepsBn": "1. কাঁঠাল সেদ্ধ করে পানি ঝরাও।\n2. তেলে পেঁয়াজ ও বাটা মসলা কষাও।\n3. কাঁঠাল, আলু ও গুঁড়া মসলা দিয়ে কষাও।\n4. পানি দিয়ে সেদ্ধ করে গরম মসলা দাও।",
+   "stepsEn": "1. Boil jackfruit and drain.\n2. Fry onion and paste spices.\n3. Add jackfruit, potato and ground spices.\n4. Simmer and finish with garam masala."
+  },
+  {
+   "nameBn": "হাঁসের মাংস",
+   "nameEn": "Duck Curry",
+   "category": "curry",
+   "minutes": 60,
+   "servings": 4,
+   "kcal": 520,
+   "descBn": "শীতের হাঁসের মাংস, ঘন মসলার ঝোল।",
+   "descEn": "Winter duck curry in a rich spiced gravy.",
+   "ingredientsBn": "হাঁসের মাংস 1 কেজি, পেঁয়াজ 3 টা, আদা রসুন বাটা 2 টেবিল চামচ, হলুদ 1 চা চামচ, মরিচ গুঁড়া 1.5 চা চামচ, গরম মসলা 1 চা চামচ, তেল 4 টেবিল চামচ, লবণ 1.5 চা চামচ",
+   "ingredientsEn": "Duck meat 1 kg, Onion 3 pc, Ginger garlic paste 2 tbsp, Turmeric 1 tsp, Chilli powder 1.5 tsp, Garam masala 1 tsp, Oil 4 tbsp, Salt 1.5 tsp",
+   "stepsBn": "1. মাংস ধুয়ে পানি ঝরাও।\n2. পেঁয়াজ ও মসলা তেলে কষাও।\n3. মাংস দিয়ে ঢেকে নিজের পানিতে রান্না করো।\n4. নরম হলে গরম মসলা দিয়ে নামাও।",
+   "stepsEn": "1. Wash duck and drain.\n2. Fry onion and spices.\n3. Cook duck covered in its own juices.\n4. Finish with garam masala when tender."
+  },
+  {
+   "nameBn": "পেঁপে ডাল",
+   "nameEn": "Papaya Dal",
+   "category": "healthy",
+   "minutes": 30,
+   "servings": 3,
+   "kcal": 190,
+   "descBn": "কাঁচা পেঁপে আর ডালের হালকা তরকারি।",
+   "descEn": "Light raw papaya and dal curry.",
+   "ingredientsBn": "কাঁচা পেঁপে 500 গ্রাম, মসুর ডাল 0.5 কাপ, পেঁয়াজ 1 টা, হলুদ 0.5 চা চামচ, কাঁচা মরিচ 2 টা, তেল 1 টেবিল চামচ, লবণ 1 চা চামচ",
+   "ingredientsEn": "Raw papaya 500 g, Red lentils 0.5 cup, Onion 1 pc, Turmeric 0.5 tsp, Green chilli 2 pc, Oil 1 tbsp, Salt 1 tsp",
+   "stepsBn": "1. পেঁপে কেটে ধোও।\n2. ডাল, পেঁপে, হলুদ পানি দিয়ে সেদ্ধ করো।\n3. লবণ দিয়ে ঘুঁটে নাও।\n4. পেঁয়াজ মরিচের ফোড়ন দাও।",
+   "stepsEn": "1. Cut and wash papaya.\n2. Cook dal and papaya with turmeric and water.\n3. Add salt and whisk.\n4. Temper with onion and chilli."
+  },
+  {
+   "nameBn": "কলা পিঠা",
+   "nameEn": "Banana Pitha",
+   "category": "sweet",
+   "minutes": 25,
+   "servings": 3,
+   "kcal": 280,
+   "descBn": "পাকা কলা আর চালের গুঁড়ার সহজ পিঠা।",
+   "descEn": "Easy ripe banana and rice flour pitha.",
+   "ingredientsBn": "পাকা কলা 4 টা, চালের গুঁড়া 1 কাপ, গুড় 0.25 কাপ, নারকেল কোরা 0.5 কাপ, তেল 2 টেবিল চামচ",
+   "ingredientsEn": "Ripe banana 4 pc, Rice flour 1 cup, Jaggery 0.25 cup, Grated coconut 0.5 cup, Oil 2 tbsp",
+   "stepsBn": "1. কলা চটকে গুড় মেশাও।\n2. চালের গুঁড়া ও নারকেল দিয়ে ঘন মিশ্রণ করো।\n3. তাওয়ায় তেল দিয়ে ছোট পিঠা ভাজো।\n4. দুই পাশ সোনালি হলে নামাও।",
+   "stepsEn": "1. Mash banana with jaggery.\n2. Mix rice flour and coconut into a thick batter.\n3. Fry small pitha in oil on a pan.\n4. Serve when golden on both sides."
+  },
+  {
+   "nameBn": "সবজি স্যুপ",
+   "nameEn": "Vegetable Soup",
+   "category": "healthy",
+   "minutes": 25,
+   "servings": 2,
+   "kcal": 160,
+   "descBn": "হালকা সবজি স্যুপ, অসুস্থ দিনে আরাম।",
+   "descEn": "Light vegetable soup for sick days.",
+   "ingredientsBn": "গাজর 1 টা, পেঁপে 1 কাপ, লাউ 1 কাপ, আদা 1 চা চামচ, গোলমরিচ 0.25 চা চামচ, তেল 0.5 টেবিল চামচ, লবণ 0.5 চা চামচ",
+   "ingredientsEn": "Carrot 1 pc, Papaya 1 cup, Bottle gourd 1 cup, Ginger 1 tsp, Black pepper 0.25 tsp, Oil 0.5 tbsp, Salt 0.5 tsp",
+   "stepsBn": "1. সবজি ছোট করে কাটো।\n2. পানি, আদা দিয়ে সেদ্ধ করো।\n3. লবণ ও গোলমরিচ দাও।\n4. গরম গরম পরিবেশন করো।",
+   "stepsEn": "1. Dice vegetables.\n2. Boil with water and ginger.\n3. Add salt and pepper.\n4. Serve hot."
   }
  ],
  "guides": [
@@ -985,6 +1153,111 @@
    "titleEn": "Reporting wrong information",
    "bodyBn": "কোনো তথ্য ভুল দেখলে যোগাযোগ পেজে জানাও, যাচাই করে ঠিক করা হবে।",
    "bodyEn": "If you see wrong information, report it on the contact page for verification."
+  },
+  {
+   "page": "recipes",
+   "titleBn": "বেঁচে যাওয়া ভাত কাজে লাগাও",
+   "titleEn": "Use leftover rice",
+   "bodyBn": "ফ্রাইড রাইস, খিচুড়ি বা পান্তা করে খাও। ভাত ফ্রিজে রেখে পরদিন ভালো করে গরম করো।",
+   "bodyEn": "Make fried rice, khichuri or panta. Refrigerate rice and reheat well next day."
+  },
+  {
+   "page": "bazar",
+   "titleBn": "সাপ্তাহিক বাজার ভাগ করো",
+   "titleEn": "Split weekly bazar",
+   "bodyBn": "শুকনা জিনিস একবারে, সবজি মাছ দুইবারে কিনলে নষ্ট কম হয়।",
+   "bodyEn": "Buy dry goods once, vegetables and fish twice to reduce waste."
+  },
+  {
+   "page": "mess",
+   "titleBn": "মিল বন্ধের নিয়ম লিখে রাখো",
+   "titleEn": "Write meal-off rules",
+   "bodyBn": "কে কখন মিল বন্ধ করবে, আগের রাতে জানানোর নিয়ম সবার জন্য এক রাখো।",
+   "bodyEn": "Keep one clear rule for meal-off notice, ideally the night before."
+  },
+  {
+   "page": "catering",
+   "titleBn": "অতিথি সংখ্যা নিশ্চিত করো",
+   "titleEn": "Confirm guest count",
+   "bodyBn": "রান্নার আগের দিন অতিথি সংখ্যা আবার নিশ্চিত করলে খাবার নষ্ট কমে।",
+   "bodyEn": "Reconfirm guest count the day before cooking to reduce waste."
+  },
+  {
+   "page": "directory",
+   "titleBn": "আসল দাম যাচাই করো",
+   "titleEn": "Verify real prices",
+   "bodyBn": "নমুনা তালিকার দাম উদাহরণ মাত্র। অর্ডারের আগে দোকান থেকে আসল দাম জেনে নাও।",
+   "bodyEn": "Sample listing prices are examples. Confirm real price before ordering."
+  },
+  {
+   "page": "platform",
+   "titleBn": "রোগীর খাবারে সাবধান",
+   "titleEn": "Be careful with patient food",
+   "bodyBn": "ডায়েট তথ্য সাধারণ ধারণা। অসুখ থাকলে ডাক্তারের পরামর্শই শেষ কথা।",
+   "bodyEn": "Diet notes are general. A doctor's advice comes first in illness."
+  },
+  {
+   "page": "pro",
+   "titleBn": "প্রতি সপ্তাহে ব্যাকআপ নাও",
+   "titleEn": "Back up weekly",
+   "bodyBn": "মেস, দোকান ও অর্ডারের তথ্য প্রতি সপ্তাহে JSON ব্যাকআপে রাখো।",
+   "bodyEn": "Export mess, shop and order data as JSON backup every week."
+  },
+  {
+   "page": "home",
+   "titleBn": "আজকের মেনু আগে ঠিক করো",
+   "titleEn": "Decide today's menu first",
+   "bodyBn": "সকালে মেনু ঠিক থাকলে বাজার আর রান্না দুটোই সহজ হয়।",
+   "bodyEn": "A morning menu decision makes bazar and cooking easier."
+  },
+  {
+   "page": "recipes",
+   "titleBn": "মসলা কম দিয়ে শুরু করো",
+   "titleEn": "Start with less spice",
+   "bodyBn": "ঝাল লবণ পরে বাড়ানো যায়, কমানো কঠিন।",
+   "bodyEn": "Heat and salt can be added later, rarely removed."
+  },
+  {
+   "page": "bazar",
+   "titleBn": "ফ্রিজের জিনিস আগে দেখো",
+   "titleEn": "Check fridge first",
+   "bodyBn": "বাজারের আগে ঘরে কী আছে দেখলে একই জিনিস দুইবার কেনা হয় না।",
+   "bodyEn": "Check home stock before bazar to avoid buying twice."
+  },
+  {
+   "page": "mess",
+   "titleBn": "বাজার খরচ ছবি তুলে রাখো",
+   "titleEn": "Photo bazar receipts",
+   "bodyBn": "রসিদের ছবি থাকলে মাস শেষে হিসাব মেলানো সহজ।",
+   "bodyEn": "Receipt photos make month-end accounts easy."
+  },
+  {
+   "page": "catering",
+   "titleBn": "খাবার গরম রাখার ব্যবস্থা",
+   "titleEn": "Keep food hot",
+   "bodyBn": "পরিবেশনের আগে ঢেকে রাখো, বারবার গরম করলে স্বাদ কমে।",
+   "bodyEn": "Keep covered before serving, repeated reheating hurts taste."
+  },
+  {
+   "page": "directory",
+   "titleBn": "নিজের ব্যবসা ঠিক তথ্য দাও",
+   "titleEn": "Give correct business details",
+   "bodyBn": "ভুল মোবাইল বা দাম দিলে ক্রেতা হারাবে। তথ্য বদলালে আপডেট করো।",
+   "bodyEn": "Wrong mobile or price loses customers. Update when details change."
+  },
+  {
+   "page": "company",
+   "titleBn": "সমস্যা জানানোর নিয়ম",
+   "titleEn": "How to report a problem",
+   "bodyBn": "কোন পেজে, কী সমস্যা, ফোনের স্ক্রিনশটসহ ইমেইল করলে দ্রুত সমাধান হয়।",
+   "bodyEn": "Email the page, problem and a screenshot for a faster fix."
+  },
+  {
+   "page": "pro",
+   "titleBn": "বাকির খাতা প্রতিদিন মেলাও",
+   "titleEn": "Reconcile khata daily",
+   "bodyBn": "দোকানের বাকি প্রতিদিন মেলালে মাস শেষে ভুল কমে।",
+   "bodyEn": "Daily khata checks reduce month-end errors."
   }
  ],
  "bazarItems": [
@@ -1017,7 +1290,17 @@
   "ঘি",
   "বেসন",
   "নারকেল",
-  "গুড়"
+  "গুড়",
+  "বেগুন",
+  "ফুলকপি",
+  "ঢেঁড়স",
+  "কুমড়া",
+  "লাউ",
+  "পেঁপে",
+  "গাজর",
+  "বাঁধাকপি",
+  "সয়াবিন তেল",
+  "কালোজিরা"
  ],
  "diet": [
   {
@@ -1055,6 +1338,12 @@
    "titleEn": "Anaemia",
    "bodyBn": "কলিজা, ডিম, শাক ও ডাল রাখো, ডাক্তারের পরীক্ষা করাও।",
    "bodyEn": "Include liver, egg, greens and dal, and get checked by a doctor."
+  },
+  {
+   "titleBn": "ওজন নিয়ন্ত্রণ",
+   "titleEn": "Weight control",
+   "bodyBn": "ভাজা ও মিষ্টি কমাও, শাকসবজি ও ডাল বাড়াও। সাধারণ তথ্য, ডাক্তারের পরামর্শ নয়।",
+   "bodyEn": "Reduce fried food and sweets, add vegetables and dal. General information, not medical advice."
   }
  ],
  "company": [

@@ -546,3 +546,11 @@ header,nav#nav{transform:none;backface-visibility:visible}
 /* SEO/a11y 2027-01-01: link contrast, reduced motion (no blur) */
 a{color:#A34A08}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* Advance 2027-01-01 quick tools, sharp, no blur */
+.quicktools{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.qtool{display:flex;align-items:center;gap:10px;padding:16px;border:1px solid #e3e3e3;border-radius:14px;background:#fff;color:#222;text-decoration:none;min-height:58px}
+.qtool .ic{color:#F08630;flex:none}.qtool b{line-height:1.25}
+.advnote{margin:0 0 18px}
+@media(max-width:760px){.quicktools{grid-template-columns:repeat(2,1fr);gap:12px}.qtool{padding:14px}}
+@media(max-width:360px){.quicktools{grid-template-columns:1fr 1fr;gap:10px}.qtool{gap:8px;padding:12px}}

@@ -146,6 +146,8 @@ function homeHTML(){
  const sug=pantrySuggest();
  return `<div class="hero"><h1>${t().hero}</h1><p>${t().herop}</p></div><div class="trustgrid">${[["platform",S.lang==="bn"?"৬৪ জেলা":"64 districts",S.lang==="bn"?"ঢাকা থেকে গ্রাম, সব জায়গা":"Dhaka to village, everywhere"],["recipe",S.lang==="bn"?"বাংলা প্রথম":"Bangla first",S.lang==="bn"?"সহজ ভাষায় সবার জন্য":"Simple language for everyone"],["student",S.lang==="bn"?"ছোট ফোনে চলে":"Runs on small phones",S.lang==="bn"?"কম ডেটা, হালকা পেজ":"Low data, light pages"],["heart",S.lang==="bn"?"মূল সেবা ফ্রি":"Core service free",S.lang==="bn"?"গরীব বড়লোক সবার জন্য":"For rich and poor alike"]].map(x=>`<div class="trust">${icon(x[0])}<b>${x[1]}</b><span>${x[2]}</span></div>`).join("")}</div>
  <button class="btn" onclick="go('platform')">${icon("platform")}${pt().platform} · ${pt().dir}</button>
+ <div class="quicktools" aria-label="Quick tools">${[["/bazar","bazar",S.lang==="bn"?"বাজার লিস্ট":"Bazar list"],["/bazar#plan","calendar",S.lang==="bn"?"মিল প্ল্যান":"Meal plan"],["/mess","mess",S.lang==="bn"?"মেস হিসাব":"Mess accounts"],["/platform#diet","heart",S.lang==="bn"?"রোগীর ডায়েট":"Patient diet"],["/districts","pin",S.lang==="bn"?"৬৪ জেলা":"64 districts"],["/pro","platform","Pro"]].map(x=>`<a class="qtool" href="${x[0]}">${icon(x[1])}<b>${x[2]}</b></a>`).join("")}</div>
+ <p class="note advnote">${S.lang==="bn"?`এখন ${R.length}টি রেসিপি একই আপডেটে ওয়েবসাইট ও অ্যাপে আসে।`:`Now ${R.length} recipes arrive on website and app in the same update.`}</p>
  <div class="modes">${[["bachelor","bachelor",t().bd],["student","student",t().sd],["patient","patient",t().pd]].map(([m,ic,d])=>`<div class="mode ${S.mode===m?"on":""}" onclick="setMode('${m}')">${icon(ic)}<b>${t()[m]}</b><span>${d}</span></div>`).join("")}</div>
  <input class="search" placeholder="${t().search}" value="${esc(view.q)}" oninput="view.q=this.value;renderList()">
  <div class="chips">${CATS.map(c=>`<button class="chip ${view.cat===c[0]?"on":""}" onclick="setCat('${c[0]}')">${S.lang==="bn"?c[1]:c[2]}</button>`).join("")}</div>
@@ -675,4 +677,28 @@ render=function(){
 };
 
 if(window.PAGE){view.page=window.PAGE.page||"home";if(window.PAGE.company)view.company=window.PAGE.company;if(window.PAGE.proTab)view.proTab=window.PAGE.proTab;if(location.hash){const h=location.hash.slice(1);if(view.page==="company")view.company=h;else if(["plan","diet","tracking","addbiz"].includes(h))view.page=h}}
+
+/* Advance 2027-01-01: website reads same OTA content as APK, so recipes stay in sync */
+window.RANNAGHOR_CONTENT=null;
+function mergeOtaRecipes(d){
+ if(!d||!Array.isArray(d.recipes))return false;
+ window.RANNAGHOR_CONTENT=d;
+ const have=new Set(R.map(r=>r.n[1].toLowerCase()));let added=0,nextId=Math.max(...R.map(r=>r.id))+1;
+ const splitIng=s=>String(s||"").split(",").map(x=>x.trim()).filter(Boolean);
+ const splitSteps=s=>String(s||"").split("\n").map(x=>x.replace(/^\d+[.।]\s*/,"").trim()).filter(Boolean);
+ d.recipes.forEach(r=>{
+  if(!r.nameEn||have.has(r.nameEn.toLowerCase()))return;
+  const ib=splitIng(r.ingredientsBn),ie=splitIng(r.ingredientsEn),sb=splitSteps(r.stepsBn),se=splitSteps(r.stepsEn);
+  const ing=ie.map((x,i)=>[ib[i]||x,x,1,""]);
+  const steps=se.map((x,i)=>[sb[i]||x,x]);
+  const modes=r.category==="healthy"?["bachelor","student","patient"]:["bachelor","student"];
+  R.push({id:nextId++,n:[r.nameBn||r.nameEn,r.nameEn],c:r.category||"quick",m:modes,t:r.minutes||20,s:r.servings||2,k:r.kcal||250,d:["সহজ","Easy"],col:"#ffffff",desc:[r.descBn||"",r.descEn||""],ing,steps});
+  added++;
+ });
+ return added>0;
+}
+function loadOtaContent(){
+ fetch("content.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(d=>{if(mergeOtaRecipes(d)&&typeof render==="function")render()}).catch(()=>{});
+}
 render();
+loadOtaContent();

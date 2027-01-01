@@ -11,8 +11,8 @@
 
 <p align="center">
   <a href="https://www.rannaghor.bond"><img alt="Live website" src="https://img.shields.io/badge/Live-www.rannaghor.bond-F08630"></a>
-  <img alt="Recipes" src="https://img.shields.io/badge/Recipes-40-F08630">
-  <img alt="Guides" src="https://img.shields.io/badge/Guides-60-F08630">
+  <img alt="Recipes" src="https://img.shields.io/badge/Recipes-52-F08630">
+  <img alt="Guides" src="https://img.shields.io/badge/Guides-75-F08630">
   <img alt="Districts" src="https://img.shields.io/badge/Districts-64-F08630">
   <img alt="Languages" src="https://img.shields.io/badge/Bangla%20%2B%20English-2-F08630">
 </p>
@@ -37,7 +37,7 @@ The interface is fully bilingual, Bangla first with English alongside, using Not
 
 | Area | What it does |
 |---|---|
-| **Recipes** | 40 recipes in Bangla and English with ingredients, steps, cook mode and custom food illustrations |
+| **Recipes** | 52 recipes in Bangla and English with ingredients, steps, cook mode and custom food illustrations |
 | **Guides** | 60 practical guides covering kitchen, bazar, mess, catering and daily food decisions |
 | **64 Districts** | A detail card for every district of Bangladesh: division, known food, bazar, mess and hotel guidance, catering notes, with search and division filter |
 | **Directory** | Restaurants, hotels, catering, clubs, cafes, messes, small shops, bakeries, sweet shops, tea stalls, food courts and community kitchens, filterable by district and category |
