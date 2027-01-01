@@ -519,3 +519,14 @@ main .btn{margin-right:14px}
  main .btn{margin-right:12px}
  .rowbtns{gap:12px}
 }
+
+/* Anti-shake fix 2027-01-01: mobile URL bar must not resize layout */
+html{overflow-y:auto;scrollbar-gutter:auto;overscroll-behavior-y:none}
+main{min-height:0!important}
+#app{min-height:0!important}
+header,nav#nav{transform:translateZ(0);backface-visibility:hidden}
+body{overflow-x:clip}
+@media(max-width:760px){
+ ::-webkit-scrollbar{width:0;height:0}
+ html{scrollbar-width:none}
+}

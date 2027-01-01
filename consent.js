@@ -138,7 +138,7 @@
     buttons[1].addEventListener("click", function () { save("accepted"); });
     document.body.appendChild(banner);
     fillBanner();
-    window.addEventListener("resize", fitBody);
+    var lastW=window.innerWidth;window.addEventListener("resize",function(){if(window.innerWidth!==lastW){lastW=window.innerWidth;fitBody();}});
   }
 
   function init() {
